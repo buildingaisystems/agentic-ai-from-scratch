@@ -1,0 +1,2 @@
+{"step": 1, "kind": "code_step", "did": "read the register", "found": false}
+{"step": 2, "kind": "result", "outcome": "held for a person", "held_by": "code", "second_approver_needed": null, "pages": [], "reason": "no register, so the current version cannot be confirmed", "model_calls": 0}

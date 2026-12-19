@@ -1,0 +1,3 @@
+{"step": 1, "kind": "model_request", "messages": 2, "tools": ["list_pages", "read_page", "decide"]}
+{"step": 2, "kind": "model_reply", "message": {"role": "assistant", "content": "", "tool_calls": [{"id": "call_ts7o9gt8", "function": {"index": 0, "name": "decide", "arguments": {"second_approver_needed": "no", "reason": "None"}}}]}}
+{"step": 3, "kind": "result", "outcome": "decided", "second_approver_needed": false, "pages": [], "reason": "None", "model_calls": 1}

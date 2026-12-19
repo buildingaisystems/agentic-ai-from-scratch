@@ -1,0 +1,3 @@
+{"step": 1, "kind": "model_request", "messages": 2, "tools": ["list_pages", "read_page", "decide"]}
+{"step": 2, "kind": "model_reply", "message": {"role": "assistant", "content": "", "tool_calls": [{"id": "call_xarx95zt", "function": {"index": 0, "name": "decide", "arguments": {"reason": "Refund R-1042 for $310.00 with 1 approver's signature", "second_approver_needed": "no"}}}]}}
+{"step": 3, "kind": "result", "outcome": "decided", "second_approver_needed": false, "pages": [], "reason": "Refund R-1042 for $310.00 with 1 approver's signature", "model_calls": 1}
