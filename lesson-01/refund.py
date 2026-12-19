@@ -9,7 +9,7 @@ A $310.00 refund has one approver's signature. Does it need a second one?
 Options:
     --model llama3.2:3b           a local model served by Ollama (the default)
     --replay runs/FILE.jsonl      replay a saved run, with no model at all
-    --seed 1                      repeat a run exactly
+    --seed 1                      pick the run (the same seed usually repeats it)
     --no-register                 take the policy register away
     --save runs/FILE.jsonl        save every step of this run
 """
