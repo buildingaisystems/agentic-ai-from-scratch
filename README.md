@@ -11,9 +11,9 @@ the saved runs behind every number shown in the video.
 
 ## Lessons
 
-| # | Lesson | Folder |
-| --- | --- | --- |
-| 1 | What is an AI agent? A reply, a workflow and an agent, on one refund check and on five refund emails | [lesson-01](lesson-01) |
+| # | Lesson | Video | Code |
+| --- | --- | --- | --- |
+| 1 | What is an AI agent? A reply, a workflow and an agent, on one refund check and on five refund emails | [Watch (55 min)](https://www.youtube.com/watch?v=wRFBY4NGQsQ) | [lesson-01](lesson-01) |
 
 ## What you need
 

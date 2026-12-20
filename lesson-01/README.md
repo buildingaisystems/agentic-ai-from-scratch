@@ -2,6 +2,8 @@
 
 Two small jobs, each done three ways: as a reply, as a workflow and as an agent.
 
+This is the code from the third sitting of [lesson 1](https://www.youtube.com/watch?v=wRFBY4NGQsQ). The first two sittings need only pen and paper.
+
 ## Job 1: one refund check
 
 A $310.00 refund has one approver's signature. Does it need a second one before it is paid?
