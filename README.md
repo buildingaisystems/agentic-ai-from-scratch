@@ -1,9 +1,8 @@
 # Agentic AI from Scratch
 
 A free course on building AI agents, from the first idea on paper to a system you would put in
-front of real work. Nine lessons. One question runs through all of them:
-
-**What should the model be allowed to decide?**
+front of real work. Nine lessons. You learn to build an agent, so that you can direct and check the
+agents you will work beside.
 
 Based on the book *Agentic AI for Serious Engineers*. From [Building AI Systems](https://www.youtube.com/@BuildingAISys).
 
@@ -14,7 +13,7 @@ the saved runs behind every number shown in the video.
 
 | # | Lesson | Folder |
 | --- | --- | --- |
-| 1 | Who chooses the next step? A reply, a workflow and an agent on one refund | [lesson-01](lesson-01) |
+| 1 | What is an AI agent? A reply, a workflow and an agent, on one refund check and on five refund emails | [lesson-01](lesson-01) |
 
 ## What you need
 

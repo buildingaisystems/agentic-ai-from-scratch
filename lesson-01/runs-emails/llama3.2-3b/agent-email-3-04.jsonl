@@ -1,0 +1,3 @@
+{"step": 1, "kind": "model_request", "messages": 2, "tools": ["read_rules", "list_orders", "get_order", "get_payments", "get_delivery", "suggest"]}
+{"step": 2, "kind": "model_reply", "message": {"role": "assistant", "content": "", "tool_calls": [{"id": "call_u4rk4lja", "function": {"index": 0, "name": "suggest", "arguments": {"reason": "Incorrect charge for headphones", "action": "refund", "order_id": "7003", "amount": "2"}}}]}}
+{"step": 3, "kind": "result", "outcome": "suggested", "by": "model", "action": "refund", "order_id": "7003", "amount": 2.0, "reason": "Incorrect charge for headphones", "right": false, "tools_used": [], "model_calls": 1}

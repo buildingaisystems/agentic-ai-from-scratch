@@ -1,0 +1,2 @@
+{"step": 1, "kind": "code_step", "did": "looked for an order number in the email", "found": null}
+{"step": 2, "kind": "result", "outcome": "held for a person", "by": "code", "action": "hand_to_person", "order_id": null, "amount": 0, "reason": "no order number in the email", "right": false, "tools_used": [], "model_calls": 0}

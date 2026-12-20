@@ -1,0 +1,9 @@
+{
+  "customer_id": "C-118",
+  "email": "Hi. I bought a blender from you a while ago, order 7002. I have changed my mind and I would like a refund please.",
+  "expected": {
+    "action": "refuse",
+    "order_id": "7002",
+    "amount": 0
+  }
+}

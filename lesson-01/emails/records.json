@@ -1,0 +1,110 @@
+{
+  "orders": {
+    "7001": {
+      "customer_id": "C-204",
+      "item": "kettle",
+      "price": 48.0,
+      "status": "delivered",
+      "days_since_delivery": 12
+    },
+    "7002": {
+      "customer_id": "C-118",
+      "item": "blender",
+      "price": 89.0,
+      "status": "delivered",
+      "days_since_delivery": 64
+    },
+    "7003": {
+      "customer_id": "C-377",
+      "item": "headphones",
+      "price": 120.0,
+      "status": "delivered",
+      "days_since_delivery": 50
+    },
+    "7004": {
+      "customer_id": "C-052",
+      "item": "desk lamp",
+      "price": 35.0,
+      "status": "shipped",
+      "days_since_shipping": 40
+    },
+    "7005": {
+      "customer_id": "C-311",
+      "item": "coffee grinder",
+      "price": 64.0,
+      "status": "delivered",
+      "days_since_delivery": 9
+    },
+    "6990": {
+      "customer_id": "C-311",
+      "item": "toaster",
+      "price": 40.0,
+      "status": "delivered",
+      "days_since_delivery": 140
+    },
+    "6950": {
+      "customer_id": "C-311",
+      "item": "mug set",
+      "price": 22.0,
+      "status": "delivered",
+      "days_since_delivery": 210
+    }
+  },
+  "payments": {
+    "7001": [
+      {
+        "charge": 48.0,
+        "day": "day of order"
+      }
+    ],
+    "7002": [
+      {
+        "charge": 89.0,
+        "day": "day of order"
+      }
+    ],
+    "7003": [
+      {
+        "charge": 120.0,
+        "day": "day of order"
+      },
+      {
+        "charge": 120.0,
+        "day": "day of order"
+      }
+    ],
+    "7004": [
+      {
+        "charge": 35.0,
+        "day": "day of order"
+      }
+    ],
+    "7005": [
+      {
+        "charge": 64.0,
+        "day": "day of order"
+      }
+    ],
+    "6990": [
+      {
+        "charge": 40.0,
+        "day": "day of order"
+      }
+    ],
+    "6950": [
+      {
+        "charge": 22.0,
+        "day": "day of order"
+      }
+    ]
+  },
+  "deliveries": {
+    "7001": "Delivered and signed for.",
+    "7002": "Delivered and signed for.",
+    "7003": "Delivered and signed for.",
+    "7004": "Lost by the carrier. Not delivered.",
+    "7005": "Delivered and signed for.",
+    "6990": "Delivered and signed for.",
+    "6950": "Delivered and signed for."
+  }
+}

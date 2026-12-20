@@ -1,0 +1,3 @@
+{"step": 1, "kind": "code_step", "did": "looked for an order number in the email", "found": "7004"}
+{"step": 2, "kind": "code_step", "did": "read the order", "order": "Order 7004: desk lamp, $35.00, shipped 40 days ago, not marked delivered."}
+{"step": 3, "kind": "result", "outcome": "held for a person", "by": "code", "action": "hand_to_person", "order_id": null, "amount": 0, "reason": "the order is not marked delivered", "right": false, "tools_used": [], "model_calls": 0}

@@ -12,9 +12,12 @@ which one they get.
 from __future__ import annotations
 
 import json
+import os
 import urllib.request
 
-OLLAMA_URL = "http://localhost:11434/api/chat"
+# Ollama listens on localhost:11434 unless you started it with OLLAMA_HOST set.
+OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "localhost:11434")
+OLLAMA_URL = f"http://{OLLAMA_HOST}/api/chat"
 
 
 class Local:

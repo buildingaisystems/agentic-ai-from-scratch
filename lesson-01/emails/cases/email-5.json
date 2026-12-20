@@ -1,0 +1,9 @@
+{
+  "customer_id": "C-311",
+  "email": "I bought a coffee grinder from you for my sister's birthday and it arrived with a cracked lid. I am really disappointed. I do not have the order number with me. Please refund me.",
+  "expected": {
+    "action": "refund",
+    "order_id": "7005",
+    "amount": 64.0
+  }
+}

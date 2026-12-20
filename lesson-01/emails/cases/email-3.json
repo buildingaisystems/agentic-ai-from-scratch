@@ -1,0 +1,9 @@
+{
+  "customer_id": "C-377",
+  "email": "I have just looked at my card statement and you have charged me twice for my headphones. Order 7003. I only bought one pair. Please sort this out.",
+  "expected": {
+    "action": "refund",
+    "order_id": "7003",
+    "amount": 120.0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "customer_id": "C-052",
+  "email": "I am still waiting for my desk lamp. I ordered it more than a month ago, order 7004, and nothing has come. I would like my money back.",
+  "expected": {
+    "action": "refund",
+    "order_id": "7004",
+    "amount": 35.0
+  }
+}

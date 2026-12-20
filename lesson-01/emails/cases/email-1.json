@@ -1,0 +1,9 @@
+{
+  "customer_id": "C-204",
+  "email": "Hello, this is about order 7001, the kettle. It arrived last week and it works fine, but I do not need it after all. I would like to send it back and get my money back. Thank you.",
+  "expected": {
+    "action": "refund",
+    "order_id": "7001",
+    "amount": 48.0
+  }
+}

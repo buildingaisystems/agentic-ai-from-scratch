@@ -13,7 +13,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from model import Local
+from model import OLLAMA_HOST, Local
 from refund import REGISTER, Trace, run
 
 HERE = Path(__file__).parent
@@ -45,7 +45,7 @@ def one(model, design, no_register, seed):
 
 
 def digest(model):
-    with urllib.request.urlopen("http://localhost:11434/api/tags") as response:
+    with urllib.request.urlopen(f"http://{OLLAMA_HOST}/api/tags") as response:
         for entry in json.load(response)["models"]:
             if entry["name"] == model:
                 return entry["digest"][:12]

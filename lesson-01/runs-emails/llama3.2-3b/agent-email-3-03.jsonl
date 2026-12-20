@@ -1,0 +1,3 @@
+{"step": 1, "kind": "model_request", "messages": 2, "tools": ["read_rules", "list_orders", "get_order", "get_payments", "get_delivery", "suggest"]}
+{"step": 2, "kind": "model_reply", "message": {"role": "assistant", "content": "", "tool_calls": [{"id": "call_id8vwg4k", "function": {"index": 0, "name": "suggest", "arguments": {"action": "hand_to_person", "order_id": "7003", "amount": 0, "reason": "customer disputes incorrect charge"}}}]}}
+{"step": 3, "kind": "result", "outcome": "suggested", "by": "model", "action": "hand_to_person", "order_id": "7003", "amount": 0.0, "reason": "customer disputes incorrect charge", "right": false, "tools_used": [], "model_calls": 1}
