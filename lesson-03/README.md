@@ -2,7 +2,8 @@
 
 The code from [lesson 3](https://www.youtube.com/watch?v=cIJZxRxGhoE) of Agentic AI from Scratch.
 
-Plain Python, standard library only. A local Ollama server does the model work.
+Plain Python, standard library only. A local Ollama server does the model work. New here? The set-up is in the
+[course README](../README.md#set-up-once). This lesson needs one more model than lesson 2:
 
     ollama pull llama3.2:3b
     ollama pull nomic-embed-text

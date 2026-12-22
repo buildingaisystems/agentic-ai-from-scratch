@@ -9,7 +9,7 @@ A $310.00 refund has one approver's signature. Does it need a second one before 
 The answer sits in three small pages in [`pages/`](pages). Version 8 of the refund policy is current, and it says
 above $247.50. So the right answer is yes.
 
-You need Python 3.9 or newer. Nothing else is installed with pip. Every file here uses only what comes with Python.
+The set-up is in the [course README](../README.md#set-up-once), step by step. You need Python 3.9 or newer. Nothing else is installed with pip. Every file here uses only what comes with Python.
 
 A two-page [practice sheet](practice-sheet.pdf) goes with the lesson: the set-up, the files, the two tasks from the end of the video and six questions to check yourself.
 
