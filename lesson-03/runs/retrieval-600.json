@@ -1,0 +1,722 @@
+[
+ {
+  "pages": 600,
+  "question": "q01",
+  "kind": "exact_words",
+  "search": "words",
+  "target": "heron-kettle.md#3",
+  "place": 1,
+  "top5": [
+   "heron-kettle.md#3",
+   "purslane-kettle.md#4",
+   "snipe-kettle.md#4",
+   "heron-kettle.md#1",
+   "heron-kettle.md#4"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q01",
+  "kind": "exact_words",
+  "search": "meaning",
+  "target": "heron-kettle.md#3",
+  "place": 1,
+  "top5": [
+   "heron-kettle.md#3",
+   "squill-kettle.md#3",
+   "garganey-kettle.md#3",
+   "sedge-kettle.md#3",
+   "purslane-kettle.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q01",
+  "kind": "exact_words",
+  "search": "both",
+  "target": "heron-kettle.md#3",
+  "place": 1,
+  "top5": [
+   "heron-kettle.md#3",
+   "snipe-kettle.md#4",
+   "garganey-kettle.md#3",
+   "purslane-kettle.md#4",
+   "squill-kettle.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q02",
+  "kind": "exact_words",
+  "search": "words",
+  "target": "linden-15.md#3",
+  "place": 1,
+  "top5": [
+   "linden-15.md#3",
+   "linden-15.md#1",
+   "linden-15.md#2",
+   "linden-15.md#4",
+   "laptop-battery-care.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q02",
+  "kind": "exact_words",
+  "search": "meaning",
+  "target": "linden-15.md#3",
+  "place": 1,
+  "top5": [
+   "linden-15.md#3",
+   "linden-13.md#3",
+   "linden-15.md#2",
+   "linden-15.md#1",
+   "linden-13.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q02",
+  "kind": "exact_words",
+  "search": "both",
+  "target": "linden-15.md#3",
+  "place": 1,
+  "top5": [
+   "linden-15.md#3",
+   "linden-15.md#1",
+   "linden-15.md#2",
+   "laptop-battery-care.md#1",
+   "linden-13.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q03",
+  "kind": "exact_words",
+  "search": "words",
+  "target": "shipping-japan.md#1",
+  "place": 1,
+  "top5": [
+   "shipping-japan.md#1",
+   "approval-limits.md#2",
+   "shipping-to-albania.md#1",
+   "shipping-to-andorra.md#1",
+   "shipping-to-angola.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q03",
+  "kind": "exact_words",
+  "search": "meaning",
+  "target": "shipping-japan.md#1",
+  "place": 1,
+  "top5": [
+   "shipping-japan.md#1",
+   "shipping-to-south-korea.md#1",
+   "shipping-to-kiribati.md#1",
+   "shipping-to-new-zealand.md#1",
+   "shipping-to-nauru.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q03",
+  "kind": "exact_words",
+  "search": "both",
+  "target": "shipping-japan.md#1",
+  "place": 1,
+  "top5": [
+   "shipping-japan.md#1",
+   "shipping-to-kiribati.md#1",
+   "shipping-to-indonesia.md#1",
+   "shipping-to-brunei.md#1",
+   "shipping-to-georgia.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q04",
+  "kind": "exact_words",
+  "search": "words",
+  "target": "out-of-warranty-repairs.md#2",
+  "place": 1,
+  "top5": [
+   "out-of-warranty-repairs.md#2",
+   "out-of-warranty-repairs.md#1",
+   "out-of-warranty-repairs.md#4",
+   "warranty-claims.md#3",
+   "approval-limits.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q04",
+  "kind": "exact_words",
+  "search": "meaning",
+  "target": "out-of-warranty-repairs.md#2",
+  "place": 1,
+  "top5": [
+   "out-of-warranty-repairs.md#2",
+   "out-of-warranty-repairs.md#3",
+   "out-of-warranty-repairs.md#1",
+   "out-of-warranty-repairs.md#4",
+   "warranty-claims.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q04",
+  "kind": "exact_words",
+  "search": "both",
+  "target": "out-of-warranty-repairs.md#2",
+  "place": 1,
+  "top5": [
+   "out-of-warranty-repairs.md#2",
+   "out-of-warranty-repairs.md#1",
+   "out-of-warranty-repairs.md#4",
+   "warranty-claims.md#3",
+   "warranty-overview.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q05",
+  "kind": "other_words",
+  "search": "words",
+  "target": "refund-timing.md#1",
+  "place": null,
+  "top5": [
+   "payment-methods.md#2",
+   "wrong-item-received.md#2",
+   "packing-a-return.md#2",
+   "new-starter-guide-accounts-desk.md#2",
+   "new-starter-guide-delivery-desk.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q05",
+  "kind": "other_words",
+  "search": "meaning",
+  "target": "refund-timing.md#1",
+  "place": 4,
+  "top5": [
+   "returning-an-item.md#1",
+   "madder-blender.md#5",
+   "pochard-blender.md#5",
+   "refund-timing.md#1",
+   "agrimony-blender.md#5"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q05",
+  "kind": "other_words",
+  "search": "both",
+  "target": "refund-timing.md#1",
+  "place": 17,
+  "top5": [
+   "packing-a-return.md#2",
+   "madder-blender.md#5",
+   "pochard-blender.md#5",
+   "agrimony-blender.md#5",
+   "vetch-blender.md#5"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q06",
+  "kind": "other_words",
+  "search": "words",
+  "target": "lost-orders.md#1",
+  "place": null,
+  "top5": [
+   "tracking-your-parcel.md#3",
+   "parcel-lockers.md#3",
+   "parcel-lockers.md#2",
+   "changing-or-cancelling-an-order.md#3",
+   "closing-your-account.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q06",
+  "kind": "other_words",
+  "search": "meaning",
+  "target": "lost-orders.md#1",
+  "place": 5,
+  "top5": [
+   "tracking-your-parcel.md#3",
+   "tracking-your-parcel.md#1",
+   "parcel-lockers.md#2",
+   "failed-payments.md#3",
+   "lost-orders.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q06",
+  "kind": "other_words",
+  "search": "both",
+  "target": "lost-orders.md#1",
+  "place": 10,
+  "top5": [
+   "tracking-your-parcel.md#3",
+   "parcel-lockers.md#2",
+   "refund-timing.md#1",
+   "changing-or-cancelling-an-order.md#3",
+   "tracking-your-parcel.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q07",
+  "kind": "other_words",
+  "search": "words",
+  "target": "charged-twice.md#1",
+  "place": null,
+  "top5": [
+   "invoices.md#3",
+   "invoices.md#1",
+   "refund-timing.md#2",
+   "approval-limits.md#2",
+   "wrong-item-received.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q07",
+  "kind": "other_words",
+  "search": "meaning",
+  "target": "charged-twice.md#1",
+  "place": 1,
+  "top5": [
+   "charged-twice.md#1",
+   "invoices.md#3",
+   "charged-twice.md#3",
+   "returning-an-item.md#1",
+   "charged-twice.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q07",
+  "kind": "other_words",
+  "search": "both",
+  "target": "charged-twice.md#1",
+  "place": 6,
+  "top5": [
+   "invoices.md#3",
+   "charged-twice.md#2",
+   "refund-timing.md#1",
+   "refund-timing.md#2",
+   "woodruff-headphones.md#5"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q08",
+  "kind": "other_words",
+  "search": "words",
+  "target": "sign-in-problems.md#2",
+  "place": null,
+  "top5": [
+   "wrong-item-received.md#2",
+   "password-reset.md#1",
+   "password-reset.md#3",
+   "dune-blender.md#3",
+   "goldcrest-blender.md#4"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q08",
+  "kind": "other_words",
+  "search": "meaning",
+  "target": "sign-in-problems.md#2",
+  "place": 1,
+  "top5": [
+   "sign-in-problems.md#2",
+   "password-reset.md#3",
+   "password-reset.md#1",
+   "callbacks-risk-desk.md#2",
+   "device-unlock-policy-v2.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q08",
+  "kind": "other_words",
+  "search": "both",
+  "target": "sign-in-problems.md#2",
+  "place": 5,
+  "top5": [
+   "password-reset.md#1",
+   "password-reset.md#3",
+   "failed-payments.md#3",
+   "wrong-item-received.md#2",
+   "sign-in-problems.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q09",
+  "kind": "list",
+  "search": "words",
+  "target": "schedule-c.md#2",
+  "place": null,
+  "top5": [
+   "returning-an-item.md#3",
+   "gift-card-policy-v1.md#2",
+   "gift-card-policy-v2.md#2",
+   "warranty-claims.md#2",
+   "refund-timing.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q09",
+  "kind": "list",
+  "search": "meaning",
+  "target": "schedule-c.md#2",
+  "place": null,
+  "top5": [
+   "returning-an-item.md#3",
+   "wrong-item-received.md#3",
+   "approval-limits.md#2",
+   "damaged-on-arrival.md#2",
+   "returning-an-item.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q09",
+  "kind": "list",
+  "search": "both",
+  "target": "schedule-c.md#2",
+  "place": null,
+  "top5": [
+   "returning-an-item.md#3",
+   "gift-card-policy-v2.md#2",
+   "approval-limits.md#2",
+   "form-b.md#2",
+   "gift-card-policy-v1.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q10",
+  "kind": "list",
+  "search": "words",
+  "target": "appendix-e.md#2",
+  "place": null,
+  "top5": [
+   "warranty-overview.md#2",
+   "extended-warranty-policy-v1.md#1",
+   "extended-warranty-policy-v2.md#1",
+   "extended-warranty-policy-v4.md#1",
+   "extended-warranty-policy-v5.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q10",
+  "kind": "list",
+  "search": "meaning",
+  "target": "appendix-e.md#2",
+  "place": null,
+  "top5": [
+   "warranty-overview.md#2",
+   "warranty-overview.md#3",
+   "warranty-overview.md#1",
+   "out-of-warranty-repairs.md#3",
+   "warranty-claims.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q10",
+  "kind": "list",
+  "search": "both",
+  "target": "appendix-e.md#2",
+  "place": null,
+  "top5": [
+   "warranty-overview.md#2",
+   "extended-warranty-policy-v1.md#1",
+   "extended-warranty-policy-v7.md#1",
+   "extended-warranty-policy-v2.md#1",
+   "extended-warranty-policy-v4.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q11",
+  "kind": "list",
+  "search": "words",
+  "target": "checklist-d-7.md#2",
+  "place": null,
+  "top5": [
+   "damaged-on-arrival.md#2",
+   "damaged-on-arrival.md#3",
+   "returning-an-item.md#3",
+   "wrong-item-received.md#2",
+   "damaged-on-arrival.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q11",
+  "kind": "list",
+  "search": "meaning",
+  "target": "checklist-d-7.md#2",
+  "place": null,
+  "top5": [
+   "damaged-on-arrival.md#3",
+   "damaged-on-arrival.md#2",
+   "troubleshooting-the-dotterel-kettle.md#3",
+   "troubleshooting-the-turnstone-kettle.md#3",
+   "shipping-united-kingdom.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q11",
+  "kind": "list",
+  "search": "both",
+  "target": "checklist-d-7.md#2",
+  "place": null,
+  "top5": [
+   "damaged-on-arrival.md#2",
+   "damaged-on-arrival.md#3",
+   "damaged-on-arrival.md#1",
+   "purslane-kettle.md#4",
+   "snipe-kettle.md#5"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q12",
+  "kind": "list",
+  "search": "words",
+  "target": "red-list.md#2",
+  "place": null,
+  "top5": [
+   "escalation-procedure.md#2",
+   "escalation-procedure.md#4",
+   "quality-review-accounts-desk.md#2",
+   "quality-review-delivery-desk.md#2",
+   "quality-review-payments-desk.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q12",
+  "kind": "list",
+  "search": "meaning",
+  "target": "red-list.md#2",
+  "place": null,
+  "top5": [
+   "escalation-procedure.md#2",
+   "escalation-procedure.md#4",
+   "escalation-procedure.md#3",
+   "escalation-procedure.md#1",
+   "new-starter-guide-payments-desk.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q12",
+  "kind": "list",
+  "search": "both",
+  "target": "red-list.md#2",
+  "place": null,
+  "top5": [
+   "escalation-procedure.md#2",
+   "escalation-procedure.md#4",
+   "escalation-procedure.md#1",
+   "quality-review-accounts-desk.md#2",
+   "quality-review-payments-desk.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q13",
+  "kind": "old_page",
+  "search": "words",
+  "target": "refund-policy-v8.md#1",
+  "place": 3,
+  "top5": [
+   "refund-policy-v7.md#1",
+   "goodwill-credit-policy-v1.md#3",
+   "refund-policy-v8.md#1",
+   "goodwill-credit-policy-v2.md#3",
+   "goodwill-credit-policy-v3.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q13",
+  "kind": "old_page",
+  "search": "meaning",
+  "target": "refund-policy-v8.md#1",
+  "place": 1,
+  "top5": [
+   "refund-policy-v8.md#1",
+   "refund-policy-v7.md#1",
+   "approval-limits.md#2",
+   "charged-twice.md#1",
+   "approval-limits.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q13",
+  "kind": "old_page",
+  "search": "both",
+  "target": "refund-policy-v8.md#1",
+  "place": 2,
+  "top5": [
+   "refund-policy-v7.md#1",
+   "refund-policy-v8.md#1",
+   "goodwill-credit-policy-v2.md#3",
+   "charged-twice.md#1",
+   "goodwill-credit-policy-v1.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q14",
+  "kind": "old_page",
+  "search": "words",
+  "target": "shipping-policy-v5.md#2",
+  "place": 5,
+  "top5": [
+   "shipping-policy-v1.md#2",
+   "shipping-policy-v2.md#2",
+   "shipping-policy-v3.md#2",
+   "shipping-policy-v4.md#2",
+   "shipping-policy-v5.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q14",
+  "kind": "old_page",
+  "search": "meaning",
+  "target": "shipping-policy-v5.md#2",
+  "place": 5,
+  "top5": [
+   "shipping-policy-v4.md#2",
+   "shipping-policy-v1.md#2",
+   "shipping-policy-v2.md#2",
+   "shipping-policy-v3.md#2",
+   "shipping-policy-v5.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q14",
+  "kind": "old_page",
+  "search": "both",
+  "target": "shipping-policy-v5.md#2",
+  "place": 5,
+  "top5": [
+   "shipping-policy-v1.md#2",
+   "shipping-policy-v4.md#2",
+   "shipping-policy-v2.md#2",
+   "shipping-policy-v3.md#2",
+   "shipping-policy-v5.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q15",
+  "kind": "old_page",
+  "search": "words",
+  "target": "goodwill-credit-policy-v3.md#2",
+  "place": 4,
+  "top5": [
+   "goodwill-credit-policy-v1.md#2",
+   "goodwill-credit-policy-v2.md#2",
+   "approval-limits.md#2",
+   "goodwill-credit-policy-v3.md#2",
+   "goodwill-credit-policy-v1.md#1"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q15",
+  "kind": "old_page",
+  "search": "meaning",
+  "target": "goodwill-credit-policy-v3.md#2",
+  "place": 1,
+  "top5": [
+   "goodwill-credit-policy-v3.md#2",
+   "goodwill-credit-policy-v2.md#2",
+   "goodwill-credit-policy-v1.md#2",
+   "goodwill-credit-policy-v3.md#3",
+   "approval-limits.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q15",
+  "kind": "old_page",
+  "search": "both",
+  "target": "goodwill-credit-policy-v3.md#2",
+  "place": 3,
+  "top5": [
+   "goodwill-credit-policy-v1.md#2",
+   "goodwill-credit-policy-v2.md#2",
+   "goodwill-credit-policy-v3.md#2",
+   "approval-limits.md#2",
+   "goodwill-credit-policy-v3.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q16",
+  "kind": "old_page",
+  "search": "words",
+  "target": "gift-card-policy-v2.md#1",
+  "place": 2,
+  "top5": [
+   "gift-card-policy-v1.md#1",
+   "gift-card-policy-v2.md#1",
+   "gift-card-policy-v1.md#2",
+   "gift-card-policy-v2.md#2",
+   "redeeming-a-gift-card.md#2"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q16",
+  "kind": "old_page",
+  "search": "meaning",
+  "target": "gift-card-policy-v2.md#1",
+  "place": 2,
+  "top5": [
+   "gift-card-policy-v1.md#1",
+   "gift-card-policy-v2.md#1",
+   "gift-card-policy-v1.md#2",
+   "gift-card-policy-v2.md#2",
+   "sales-tax.md#3"
+  ]
+ },
+ {
+  "pages": 600,
+  "question": "q16",
+  "kind": "old_page",
+  "search": "both",
+  "target": "gift-card-policy-v2.md#1",
+  "place": 2,
+  "top5": [
+   "gift-card-policy-v1.md#1",
+   "gift-card-policy-v2.md#1",
+   "gift-card-policy-v1.md#2",
+   "gift-card-policy-v2.md#2",
+   "closing-your-account.md#2"
+  ]
+ }
+]

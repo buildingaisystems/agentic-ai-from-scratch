@@ -1,0 +1,13 @@
+The model asks for: decide {'reason': "Refund R-1042 is for $310.00 and has 1 approver's signature.", 'second_approver_needed': 'yes'}
+  your code returns: 'You have not read a page yet. Read the policy before you decide.'
+The model wrote text and asked for nothing.
+The model asks for: read_page {'name': 'refund policy'}
+  your code returns: 'No page called refund policy. Call list_pages to see the names.'
+The model wrote text and asked for nothing.
+The model asks for: list_pages {}
+  your code returns: 'policy-register.md, refund-policy-v7.md, refund-policy-v8.md'
+The model wrote text and asked for nothing.
+
+Held for a person: the agent used all its model calls without deciding.
+Pages read: none
+Model calls: 6

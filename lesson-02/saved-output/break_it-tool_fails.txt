@@ -1,0 +1,21 @@
+stand-in model, failure: tool_fails
+call 1: 2 slips sent
+  the model asks for: read_page
+    read_page {"name": "refund-policy-v8.md"}
+      ran: false  The tool failed: the page could not be opened
+call 2: 4 slips sent
+  the model asks for: decide
+    decide {"second_approver_needed": "yes", "reason": "$310.00 is more than $247.50."}
+      ran: false  You have not read a page yet. Read the policy before you decide.
+call 3: 6 slips sent
+  the model wrote: (nothing)
+call 4: 8 slips sent
+  the model wrote: (nothing)
+call 5: 10 slips sent
+  the model wrote: (nothing)
+call 6: 12 slips sent
+  the model wrote: (nothing)
+
+Held for a person: the agent used all its model calls without deciding
+Pages read: none
+Model calls: 6

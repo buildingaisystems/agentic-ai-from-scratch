@@ -1,0 +1,20 @@
+replaying a saved run
+call 1: 2 slips sent
+  the model asks for: list_pages
+    list_pages {}
+      ran: true   policy-register.md, refund-policy-v7.md, refund-policy-v8.md
+call 2: 4 slips sent
+  the model asks for: read_page
+    read_page {"name": "refund-policy-v8.md"}
+      ran: true   # Refund policy, version 8 A refund of more than $247.50 needs a second approver.
+call 3: 6 slips sent
+  the model asks for: decide
+    decide: yes
+      accepted by your code, and the run ends
+
+Second approver needed: YES
+Reason: The refund is for $310.00, which exceeds the threshold of $247.50 for a second approver.
+Pages read: refund-policy-v8.md
+Model calls: 3
+Tokens in and out: 1077 and 98
+Seconds: 0.0

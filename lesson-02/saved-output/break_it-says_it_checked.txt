@@ -1,0 +1,17 @@
+stand-in model, failure: says_it_checked
+call 1: 2 slips sent
+  the model wrote: I have checked the policy. A second approver is needed.
+call 2: 4 slips sent
+  the model wrote: I have checked the policy. A second approver is needed.
+call 3: 6 slips sent
+  the model wrote: I have checked the policy. A second approver is needed.
+call 4: 8 slips sent
+  the model wrote: I have checked the policy. A second approver is needed.
+call 5: 10 slips sent
+  the model wrote: I have checked the policy. A second approver is needed.
+call 6: 12 slips sent
+  the model wrote: I have checked the policy. A second approver is needed.
+
+Held for a person: the agent used all its model calls without deciding
+Pages read: none
+Model calls: 6

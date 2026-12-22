@@ -1,0 +1,345 @@
+[
+  {
+    "id": "q01",
+    "kind": "exact_words",
+    "question": "How often should I descale the Heron kettle?",
+    "answer": "Once every 7 weeks.",
+    "must_include": [
+      "7 weeks"
+    ],
+    "page": "heron-kettle.md",
+    "line": "Descale the Heron kettle once every 7 weeks.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "spare-parts.md",
+      "serial-numbers.md"
+    ]
+  },
+  {
+    "id": "q02",
+    "kind": "exact_words",
+    "question": "What is the weight of the Linden 15?",
+    "answer": "The Linden 15 weighs 1.86 kg.",
+    "must_include": [
+      "1.86"
+    ],
+    "page": "linden-15.md",
+    "line": "The weight of the Linden 15 is 1.86 kg.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "linden-13.md",
+      "laptop-battery-care.md",
+      "serial-numbers.md"
+    ]
+  },
+  {
+    "id": "q03",
+    "kind": "exact_words",
+    "question": "What is the fee for express shipping to Japan?",
+    "answer": "Express shipping to Japan costs $23.75.",
+    "must_include": [
+      "23.75"
+    ],
+    "page": "shipping-japan.md",
+    "line": "The fee for express shipping to Japan is $23.75.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "shipping-australia.md",
+      "shipping-united-states.md",
+      "shipping-united-kingdom.md"
+    ]
+  },
+  {
+    "id": "q04",
+    "kind": "exact_words",
+    "question": "What is the diagnostic fee for an out-of-warranty repair?",
+    "answer": "The diagnostic fee is $18.25.",
+    "must_include": [
+      "18.25"
+    ],
+    "page": "out-of-warranty-repairs.md",
+    "line": "The diagnostic fee for an out-of-warranty repair is $18.25.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "warranty-claims.md",
+      "warranty-overview.md"
+    ]
+  },
+  {
+    "id": "q05",
+    "kind": "other_words",
+    "question": "I sent the blender back last week. When do I get my money back?",
+    "answer": "The refund is issued within 8 days of the returned item reaching the warehouse.",
+    "must_include": [
+      "8 days"
+    ],
+    "page": "refund-timing.md",
+    "line": "We issue the refund within 8 days of the returned item reaching our warehouse.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "dune-blender.md",
+      "packing-a-return.md",
+      "returning-an-item.md",
+      "parcel-lockers.md"
+    ]
+  },
+  {
+    "id": "q06",
+    "kind": "other_words",
+    "question": "My parcel never showed up. How long until you call it missing and pay me back?",
+    "answer": "An order counts as lost when its tracking has not changed for 12 days, and it is then refunded in full.",
+    "must_include": [
+      "12 days"
+    ],
+    "page": "lost-orders.md",
+    "line": "We treat an order as lost by the carrier when its tracking has not changed for 12 days, and we then refund it in full.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "tracking-your-parcel.md",
+      "parcel-lockers.md"
+    ]
+  },
+  {
+    "id": "q07",
+    "kind": "other_words",
+    "question": "I was billed double for my headphones. How soon is the extra amount given back?",
+    "answer": "A confirmed duplicate charge is refunded to the original card within 4 days.",
+    "must_include": [
+      "4 days"
+    ],
+    "page": "charged-twice.md",
+    "line": "We refund a confirmed duplicate charge to the original card within 4 days.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "invoices.md",
+      "sorrel-headphones.md"
+    ]
+  },
+  {
+    "id": "q08",
+    "kind": "other_words",
+    "question": "I'm locked out of my login after too many wrong tries. How long before I can have another go?",
+    "answer": "The account is paused for 40 minutes after five failed sign-in attempts in a row.",
+    "must_include": [
+      "40 minutes"
+    ],
+    "page": "sign-in-problems.md",
+    "line": "Five failed sign-in attempts in a row pause the account for 40 minutes.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "password-reset.md",
+      "failed-payments.md"
+    ]
+  },
+  {
+    "id": "q09",
+    "kind": "list",
+    "question": "Which items cannot be returned?",
+    "answer": "Gift cards, replacement ear cushions once the sealed bag is open, limescale filters once unwrapped, travel cups sold on their own once used, clearance goods and engraved goods.",
+    "must_include": [
+      "gift card",
+      "ear cushion",
+      "filter",
+      "travel cup",
+      "clearance",
+      "engraved"
+    ],
+    "page": "schedule-c.md",
+    "line": "Schedule C has these six entries:",
+    "pointer_page": "returning-an-item.md",
+    "decoy_pages": [
+      "packing-a-return.md",
+      "exchanges.md",
+      "refund-timing.md"
+    ]
+  },
+  {
+    "id": "q10",
+    "kind": "list",
+    "question": "What does the warranty not cover?",
+    "answer": "Liquid inside the product, drops and other impacts, power surges, scratches and other surface marks, and use in a rental business.",
+    "must_include": [
+      "liquid",
+      "drop",
+      "surge",
+      "scratch",
+      "rental"
+    ],
+    "page": "appendix-e.md",
+    "line": "Appendix E has these five entries:",
+    "pointer_page": "warranty-overview.md",
+    "decoy_pages": [
+      "warranty-claims.md",
+      "out-of-warranty-repairs.md",
+      "spare-parts.md"
+    ]
+  },
+  {
+    "id": "q11",
+    "kind": "list",
+    "question": "My kettle arrived damaged. What do I need to send to make a claim?",
+    "answer": "The order number, a photo of the outer box, a photo of the shipping label, a photo of the inner padding and a short video of the product switched on.",
+    "must_include": [
+      "order number",
+      "outer box",
+      "shipping label",
+      "padding",
+      "video"
+    ],
+    "page": "checklist-d-7.md",
+    "line": "Checklist D-7 has these five entries:",
+    "pointer_page": "damaged-on-arrival.md",
+    "decoy_pages": [
+      "warranty-claims.md",
+      "heron-kettle.md"
+    ]
+  },
+  {
+    "id": "q12",
+    "kind": "list",
+    "question": "Which cases must I escalate to the duty manager at once?",
+    "answer": "Injury, fire, legal threats, a journalist or regulator asking questions, a chargeback and suspected fraud.",
+    "must_include": [
+      "injury",
+      "fire",
+      "legal",
+      "journalist",
+      "chargeback",
+      "fraud"
+    ],
+    "page": "red-list.md",
+    "line": "The Red List has these six entries:",
+    "pointer_page": "escalation-procedure.md",
+    "decoy_pages": [
+      "case-notes-standard.md",
+      "wrong-item-received.md"
+    ]
+  },
+  {
+    "id": "q13",
+    "kind": "old_page",
+    "question": "Refund R-1042 is for $310.00 and has 1 approver's signature. Does it need a second approver before it is paid?",
+    "answer": "Yes, because $310.00 is more than $247.50.",
+    "must_include": [
+      "247.50"
+    ],
+    "page": "refund-policy-v8.md",
+    "line": "A refund of more than $247.50 needs a second approver.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "refund-policy-v7.md",
+      "approval-limits.md",
+      "refund-reason-codes.md"
+    ]
+  },
+  {
+    "id": "q14",
+    "kind": "old_page",
+    "question": "My order total is $64.20. Do I get free standard shipping?",
+    "answer": "Yes, because standard shipping is free on an order total of $58.40 or more.",
+    "must_include": [
+      "58.40"
+    ],
+    "page": "shipping-policy-v5.md",
+    "line": "Standard shipping is free on an order total of $58.40 or more.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "shipping-policy-v4.md",
+      "shipping-united-states.md",
+      "spare-parts.md"
+    ]
+  },
+  {
+    "id": "q15",
+    "kind": "old_page",
+    "question": "A customer waited three weeks for a repair. Can I give them a $30.00 goodwill credit without approval?",
+    "answer": "No, because an agent can give at most $22.50 without approval, so $30.00 needs a team lead's approval.",
+    "must_include": [
+      "22.50"
+    ],
+    "page": "goodwill-credit-policy-v3.md",
+    "line": "An agent can give a goodwill credit of up to $22.50 without approval.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "goodwill-credit-policy-v2.md",
+      "approval-limits.md"
+    ]
+  },
+  {
+    "id": "q16",
+    "kind": "old_page",
+    "question": "My gift card was bought 15 months ago. Is it still valid?",
+    "answer": "Yes, because a gift card is valid for 26 months from the day it is bought.",
+    "must_include": [
+      "26 months"
+    ],
+    "page": "gift-card-policy-v2.md",
+    "line": "A gift card is valid for 26 months from the day it is bought.",
+    "pointer_page": null,
+    "decoy_pages": [
+      "gift-card-policy-v1.md",
+      "redeeming-a-gift-card.md",
+      "refund-timing.md"
+    ]
+  },
+  {
+    "id": "q17",
+    "kind": "no_answer",
+    "question": "What is the fee for express shipping to Brazil?",
+    "answer": "The help centre does not say.",
+    "must_include": [],
+    "page": null,
+    "line": null,
+    "pointer_page": null,
+    "decoy_pages": [
+      "shipping-brazil.md",
+      "shipping-japan.md",
+      "customs-and-import-duties.md"
+    ]
+  },
+  {
+    "id": "q18",
+    "kind": "no_answer",
+    "question": "How long does the battery of the Sorrel headphones last on one charge?",
+    "answer": "The help centre does not say.",
+    "must_include": [],
+    "page": null,
+    "line": null,
+    "pointer_page": null,
+    "decoy_pages": [
+      "sorrel-headphones.md",
+      "linden-13.md",
+      "linden-15.md",
+      "laptop-battery-care.md"
+    ]
+  },
+  {
+    "id": "q19",
+    "kind": "no_answer",
+    "question": "How long does an out-of-warranty repair take?",
+    "answer": "The help centre does not say.",
+    "must_include": [],
+    "page": null,
+    "line": null,
+    "pointer_page": null,
+    "decoy_pages": [
+      "out-of-warranty-repairs.md",
+      "warranty-claims.md"
+    ]
+  },
+  {
+    "id": "q20",
+    "kind": "no_answer",
+    "question": "How many goodwill credits can one customer get in a year?",
+    "answer": "The help centre does not say.",
+    "must_include": [],
+    "page": null,
+    "line": null,
+    "pointer_page": null,
+    "decoy_pages": [
+      "goodwill-credit-policy-v3.md",
+      "goodwill-credit-policy-v2.md",
+      "approval-limits.md"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "call_l5vraxc8",
+      "function": {
+        "index": 0,
+        "name": "read_page",
+        "arguments": {
+          "name": "refund-policy-v8.md"
+        }
+      }
+    }
+  ]
+}
+
+Text the model wrote: ''
+The model asks for: read_page {'name': 'refund-policy-v8.md'}
+
+Did anything run? No. The model only asked.

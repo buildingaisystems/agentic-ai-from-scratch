@@ -2,7 +2,7 @@
 
 Two small jobs, each done three ways: as a reply, as a workflow and as an agent.
 
-This is the code from the third sitting of [lesson 1](https://www.youtube.com/watch?v=ntF5yHd3x7c). The first two sittings need only pen and paper.
+This is the code from the third sitting of [lesson 1](https://www.youtube.com/watch?v=3ZSdMGGbaEU). The first two sittings need only pen and paper.
 
 A two-page [practice sheet](practice-sheet.pdf) goes with the lesson: the drawing, the five jobs to sort and three questions, with answers on the second page.
 

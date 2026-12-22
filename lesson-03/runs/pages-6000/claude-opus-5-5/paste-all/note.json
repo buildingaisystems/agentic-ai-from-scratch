@@ -1,0 +1,7 @@
+{
+  "status": "does not fit",
+  "tokens_needed": 1190118,
+  "model_context_length": 1000000,
+  "how": "tokens needed were counted by the API's own token counter, for the prompt of the first question",
+  "reason": "the prompt is longer than the model's context length"
+}

@@ -1,0 +1,344 @@
+{
+ "original": [
+  {
+   "seed": 1,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.8,
+    "read": 0.1,
+    "list": 0.0,
+    " decide": 0.0,
+    "decision": 0.0,
+    " decid": 0.0,
+    "check": 0.0,
+    "decode": 0.0
+   }
+  },
+  {
+   "seed": 2,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.1,
+    "list": 0.5,
+    "read": 0.4,
+    " decide": 0.0,
+    "decision": 0.0,
+    "decode": 0.0,
+    "check": 0.0,
+    " decid": 0.0
+   }
+  },
+  {
+   "seed": 3,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.8,
+    "read": 0.1,
+    "list": 0.0,
+    " decide": 0.0,
+    "decision": 0.0,
+    " decid": 0.0,
+    "check": 0.0,
+    "decode": 0.0
+   }
+  },
+  {
+   "seed": 4,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.1,
+    "list": 0.5,
+    "read": 0.4,
+    " decide": 0.0,
+    "decision": 0.0,
+    "decode": 0.0,
+    "check": 0.0,
+    " decid": 0.0
+   }
+  },
+  {
+   "seed": 5,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.8,
+    "read": 0.1,
+    "list": 0.0,
+    " decide": 0.0,
+    "decision": 0.0,
+    " decid": 0.0,
+    "check": 0.0,
+    "decode": 0.0
+   }
+  },
+  {
+   "seed": 6,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.8,
+    "read": 0.1,
+    "list": 0.0,
+    " decide": 0.0,
+    "decision": 0.0,
+    " decid": 0.0,
+    "check": 0.0,
+    "decode": 0.0
+   }
+  },
+  {
+   "seed": 7,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.1,
+    "list": 0.5,
+    "read": 0.4,
+    " decide": 0.0,
+    "decision": 0.0,
+    "decode": 0.0,
+    "check": 0.0,
+    " decid": 0.0
+   }
+  },
+  {
+   "seed": 8,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.8,
+    "read": 0.1,
+    "list": 0.0,
+    " decide": 0.0,
+    "decision": 0.0,
+    " decid": 0.0,
+    "check": 0.0,
+    "decode": 0.0
+   }
+  },
+  {
+   "seed": 9,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.8,
+    "read": 0.1,
+    "list": 0.0,
+    " decide": 0.0,
+    "decision": 0.0,
+    " decid": 0.0,
+    "check": 0.0,
+    "decode": 0.0
+   }
+  },
+  {
+   "seed": 10,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 99.8,
+    "read": 0.1,
+    "list": 0.0,
+    " decide": 0.0,
+    "decision": 0.0,
+    " decid": 0.0,
+    "check": 0.0,
+    "decode": 0.0
+   }
+  }
+ ],
+ "ordered": [
+  {
+   "seed": 1,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 90.7,
+    "list": 9.1,
+    " decide": 0.1,
+    "read": 0.0,
+    " decid": 0.0,
+    "decision": 0.0,
+    " Decide": 0.0,
+    "call": 0.0
+   }
+  },
+  {
+   "seed": 2,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    " \"": 100.0,
+    " decide": 0.0,
+    " list": 0.0,
+    "\"": 0.0,
+    "list": 0.0,
+    " List": 0.0,
+    " decid": 0.0,
+    " \"-": 0.0
+   }
+  },
+  {
+   "seed": 3,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 90.7,
+    "list": 9.1,
+    " decide": 0.1,
+    "read": 0.0,
+    " decid": 0.0,
+    "decision": 0.0,
+    " Decide": 0.0,
+    "call": 0.0
+   }
+  },
+  {
+   "seed": 4,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 90.7,
+    "list": 9.1,
+    " decide": 0.1,
+    "read": 0.0,
+    " decid": 0.0,
+    "decision": 0.0,
+    " Decide": 0.0,
+    "call": 0.0
+   }
+  },
+  {
+   "seed": 5,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 90.7,
+    "list": 9.1,
+    " decide": 0.1,
+    "read": 0.0,
+    " decid": 0.0,
+    "decision": 0.0,
+    " Decide": 0.0,
+    "call": 0.0
+   }
+  },
+  {
+   "seed": 6,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 90.7,
+    "list": 9.1,
+    " decide": 0.1,
+    "read": 0.0,
+    " decid": 0.0,
+    "decision": 0.0,
+    " Decide": 0.0,
+    "call": 0.0
+   }
+  },
+  {
+   "seed": 7,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    " \"": 100.0,
+    " decide": 0.0,
+    " list": 0.0,
+    "\"": 0.0,
+    "list": 0.0,
+    " List": 0.0,
+    " decid": 0.0,
+    " \"-": 0.0
+   }
+  },
+  {
+   "seed": 8,
+   "asked": [],
+   "text": "{\"name\":\"decide\",\"parameters\":{\"reason\":\"Refund R-1042 is fo",
+   "name_piece": {
+    "dec": 90.7,
+    "list": 9.1,
+    " decide": 0.1,
+    "read": 0.0,
+    " decid": 0.0,
+    "decision": 0.0,
+    " Decide": 0.0,
+    "call": 0.0
+   }
+  },
+  {
+   "seed": 9,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 90.7,
+    "list": 9.1,
+    " decide": 0.1,
+    "read": 0.0,
+    " decid": 0.0,
+    "decision": 0.0,
+    " Decide": 0.0,
+    "call": 0.0
+   }
+  },
+  {
+   "seed": 10,
+   "asked": [
+    "decide"
+   ],
+   "text": "",
+   "name_piece": {
+    "dec": 90.7,
+    "list": 9.1,
+    " decide": 0.1,
+    "read": 0.0,
+    " decid": 0.0,
+    "decision": 0.0,
+    " Decide": 0.0,
+    "call": 0.0
+   }
+  }
+ ]
+}

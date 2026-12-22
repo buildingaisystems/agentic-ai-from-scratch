@@ -1,0 +1,29 @@
+stand-in model, failure: same_request
+call 1: 2 slips sent
+  the model asks for: read_page
+    read_page {"name": "refund-policy-v8.md"}
+      ran: true   # Refund policy, version 8 A refund of more than $247.50 needs a second approver.
+call 2: 4 slips sent
+  the model asks for: read_page
+    read_page {"name": "refund-policy-v8.md"}
+      ran: false  You already asked for exactly this. Use what you have, or call decide.
+call 3: 6 slips sent
+  the model asks for: read_page
+    read_page {"name": "refund-policy-v8.md"}
+      ran: false  You already asked for exactly this. Use what you have, or call decide.
+call 4: 8 slips sent
+  the model asks for: read_page
+    read_page {"name": "refund-policy-v8.md"}
+      ran: false  You already asked for exactly this. Use what you have, or call decide.
+call 5: 10 slips sent
+  the model asks for: read_page
+    read_page {"name": "refund-policy-v8.md"}
+      ran: false  You already asked for exactly this. Use what you have, or call decide.
+call 6: 12 slips sent
+  the model asks for: read_page
+    read_page {"name": "refund-policy-v8.md"}
+      ran: false  You already asked for exactly this. Use what you have, or call decide.
+
+Held for a person: the agent used all its model calls without deciding
+Pages read: refund-policy-v8.md
+Model calls: 6

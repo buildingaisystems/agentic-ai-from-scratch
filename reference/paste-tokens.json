@@ -1,0 +1,20 @@
+{
+  "60": {
+    "pages": 60,
+    "characters": 35109,
+    "tokens": 12830,
+    "how": "counted by the API"
+  },
+  "600": {
+    "pages": 600,
+    "characters": 295972,
+    "tokens": 115546,
+    "how": "counted by the API"
+  },
+  "6000": {
+    "pages": 6000,
+    "characters": 2996132,
+    "tokens": 1190118,
+    "how": "counted by the API"
+  }
+}

@@ -1,0 +1,5 @@
+Call 1, the model asks for: read_page {'name': 'refund-policy-v8.md'}
+Your code ran: read_page
+It hands back: '# Refund policy, version 8\n\nA refund of more than $247.50 needs a second approver.\n'
+
+Call 2, the model wrote: Refund R-1042 is for $310.00, which is above the threshold of $247.50. According to the current rule, a refund of this amount requires a second approver before it can be paid.

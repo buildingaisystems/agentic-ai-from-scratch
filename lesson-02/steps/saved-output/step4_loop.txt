@@ -1,0 +1,4 @@
+The model asks for: decide {'reason': "Refund R-1042 for $310.00 has 1 approver's signature.", 'second_approver_needed': 'no'}
+
+Second approver needed: no
+Reason: Refund R-1042 for $310.00 has 1 approver's signature.
