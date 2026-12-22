@@ -1,6 +1,6 @@
 # Lesson 2: Build your first agent, from an empty file
 
-The code from [lesson 2](https://www.youtube.com/watch?v=yEXJWx_VItA) of Agentic AI from Scratch.
+The code from [lesson 2](https://www.youtube.com/watch?v=dpG2SWeBci0) of Agentic AI from Scratch.
 
 One refund check, built up in five small files: a model call, a tool, the round trip, the loop, the limits.
 Then the finished agent, which also keeps a record of every step.
@@ -19,11 +19,11 @@ Type each one yourself in a folder called `mine/`, next to `steps/`. The copies 
 
 | Sitting | File | What it adds | Run it |
 | --- | --- | --- | --- |
-| 1 | [`steps/warmup.py`](steps/warmup.py) | The six Python ideas the lesson uses | `python3 steps/warmup.py` |
+| Optional | [`steps/warmup.py`](steps/warmup.py) | The six Python ideas the lesson uses | `python3 steps/warmup.py` |
 | 1 | [`steps/step1_call.py`](steps/step1_call.py) | One call to a model, and the whole reply printed | `python3 steps/step1_call.py` |
 | 1 | [`steps/step1_ten_times.py`](steps/step1_ten_times.py) | The same question with ten seeds | `python3 steps/step1_ten_times.py` |
-| 2 | [`steps/step2_tool.py`](steps/step2_tool.py) | A tool: a plain function, and a card the model can read | `python3 steps/step2_tool.py` |
-| 2 | [`steps/step3_round_trip.py`](steps/step3_round_trip.py) | Your code runs the request and sends the result back | `python3 steps/step3_round_trip.py` |
+| 1 | [`steps/step2_tool.py`](steps/step2_tool.py) | A tool: a plain function, and a card the model can read | `python3 steps/step2_tool.py` |
+| 1 | [`steps/step3_round_trip.py`](steps/step3_round_trip.py) | Your code runs the request and sends the result back | `python3 steps/step3_round_trip.py` |
 | 2 | [`steps/step4_loop.py`](steps/step4_loop.py) | Three tools and a loop | `python3 steps/step4_loop.py` |
 | 2 | [`steps/step5_limits.py`](steps/step5_limits.py) | A counter, a guard, and a way out to a person | `python3 steps/step5_limits.py` |
 | 3 | [`agent.py`](agent.py) | The finished agent: step 5 plus a saved record of every step | `python3 agent.py` |
