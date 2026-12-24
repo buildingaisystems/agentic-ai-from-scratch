@@ -16,6 +16,8 @@ the saved runs behind every number shown in the video.
 | 1 | What is an AI agent? A reply, a workflow and an agent, on one refund check and on five refund emails | [Watch (57 min)](https://www.youtube.com/watch?v=3ZSdMGGbaEU) | [lesson-01](lesson-01) |
 | 2 | Build your first agent from an empty file: a model call, tools, a loop and limits, in plain Python | [Watch (66 min)](https://www.youtube.com/watch?v=dpG2SWeBci0) | [lesson-02](lesson-02) |
 | 3 | How an agent finds what it needs: search by words and by meaning, search then write, search as a tool, and what changes at 6,000 pages | [Watch (102 min)](https://www.youtube.com/watch?v=YepIChSa2gQ) | [lesson-03](lesson-03) |
+| 4 | What should an agent keep for tomorrow? Notes, forgetting, a job that stops halfway, and forty tools on one desk | Out 25 December | [lesson-04](lesson-04) |
+| 5 | How do you know it works? Read the replies, mark them yourself, then with a program and with a model as the judge | Out 27 December | [lesson-05](lesson-05) |
 
 ## Set up once
 

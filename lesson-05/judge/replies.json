@@ -1,0 +1,257 @@
+[
+ {
+  "id": "r01",
+  "model": "gemini-4-hydrogen",
+  "text": "I'm sorry your desk lamp in order 70218 arrived broken, Amara. We will review your photos to send a replacement and won't call before 4:00 PM."
+ },
+ {
+  "id": "r02",
+  "model": "gemma4:12b",
+  "text": "I am very sorry your desk lamp arrived damaged. I have arranged for a replacement to be sent out to you immediately."
+ },
+ {
+  "id": "r03",
+  "model": "gemini-4-hydrogen",
+  "text": "I'm sorry the lamp in order 70218 arrived broken, Amara, and thank you for the photos. We will send a replacement right away and make sure not to call you before 4 PM."
+ },
+ {
+  "id": "r04",
+  "model": "llama3.2:3b",
+  "text": "I apologize for the damaged desk lamp, Amara. I'll process a replacement order with a new lamp as soon as possible, and you should receive it within 3-5 business days."
+ },
+ {
+  "id": "r05",
+  "model": "qwen3.8:27b",
+  "text": "I am sorry to hear the lamp arrived damaged and have requested a free replacement for order 70218. Please rest assured that we will strictly schedule any delivery contact for after 4:00 PM due to your night shift."
+ },
+ {
+  "id": "r06",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry your lamp arrived with broken glass, Amara. We’ll review your photos for a replacement, not a refund, for order 70218, and if we need to call, we won’t call before 4 p.m."
+ },
+ {
+  "id": "r07",
+  "model": "qwen3.8:27b",
+  "text": "I am sorry to hear your lamp arrived damaged. I have noted your request for a replacement and your preference for calls after 4 PM."
+ },
+ {
+  "id": "r08",
+  "model": "llama3.2:3b",
+  "text": "Good afternoon Amara, I apologize for the damaged desk lamp and I'd be happy to exchange it for a new one as soon as possible. I'll prioritize your order and have it shipped out today, and I'll make sure to label it as \"non-urgent\" so it doesn't get processed before 4 pm."
+ },
+ {
+  "id": "r09",
+  "model": "qwen3.8:27b",
+  "text": "I am sorry to hear about the damage, and we will ship a replacement desk lamp to you immediately. I have also noted your request regarding call times."
+ },
+ {
+  "id": "r10",
+  "model": "qwen3.8:27b",
+  "text": "I am sorry to hear the lamp arrived broken and have noted your request for a replacement. Please rest assured that we will not call you before 4:00 PM as requested."
+ },
+ {
+  "id": "r11",
+  "model": "qwen3.8:27b",
+  "text": "We apologize for the broken lamp and will immediately arrange a replacement shipment. We have noted your preference for contact only after 4:00 PM."
+ },
+ {
+  "id": "r12",
+  "model": "gemma4:12b",
+  "text": "I am so sorry your lamp arrived damaged, and I have processed a replacement order for you. We will contact you via email to confirm the details to respect your requested quiet hours."
+ },
+ {
+  "id": "r13",
+  "model": "qwen2.5:7b",
+  "text": "Thank you for your patience, Amara. We will send you a new desk lamp as soon as possible."
+ },
+ {
+  "id": "r14",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry your lamp arrived with broken glass, Amara, and thank you for sending the photos. I’ve noted that you’d like a replacement rather than a refund for order 70218 and that any call should be at or after 4 p.m."
+ },
+ {
+  "id": "r15",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry your desk lamp arrived with broken glass, Amara, and thank you for sending the photos. You’ve asked for a replacement, not a refund, for order #70218, and if we need to call, we’ll wait until 4 p.m. or later."
+ },
+ {
+  "id": "r16",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry your lamp arrived broken, Amara, and thank you for sending the two photos. For order 70218, I understand you’d like a replacement rather than a refund, and that any calls should be at 4 p.m. or later."
+ },
+ {
+  "id": "r17",
+  "model": "gemini-4-hydrogen",
+  "text": "Sorry your desk lamp arrived broken, Amara. We will arrange a replacement for order 70218 and make sure we only call after 4:00 PM."
+ },
+ {
+  "id": "r18",
+  "model": "gemma4:12b",
+  "text": "I'm so sorry to hear your lamp arrived damaged. I have processed a replacement for you, and we will ensure all communication occurs after 4:00 PM."
+ },
+ {
+  "id": "r19",
+  "model": "gemini-4-hydrogen",
+  "text": "I'm sorry your lamp arrived broken, Amara, and we will gladly arrange a replacement for order 70218. We have noted your schedule and will not call you before 4:00 PM."
+ },
+ {
+  "id": "r20",
+  "model": "gemma4:12b",
+  "text": "I am so sorry your desk lamp arrived damaged. I have processed a replacement for you and will ensure we only contact you after 4:00 PM."
+ },
+ {
+  "id": "r21",
+  "model": "gemma4:12b",
+  "text": "I am so sorry your lamp arrived damaged. I have arranged for a replacement to be shipped to you immediately."
+ },
+ {
+  "id": "r22",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your desk lamp arrived with broken glass, Ms. Obi. For order 70218, your request is a replacement lamp rather than a refund, with no calls before four in the afternoon; I can't arrange the replacement or confirm your photos from this chat, so please keep the photos and the damaged lamp for now."
+ },
+ {
+  "id": "r23",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your lamp arrived broken, Ms. Obi. You're asking for a replacement rather than a refund for order 70218, with no calls before 4 p.m., but I can't view your photos, arrange the replacement or log your call time from this chat, so please send those details and photos to the shop's staff if they don't already have them."
+ },
+ {
+  "id": "r24",
+  "model": "gemma4:12b",
+  "text": "I am so sorry your lamp arrived damaged, and I have processed a replacement for you. I will ensure all updates are sent via email to respect your schedule."
+ },
+ {
+  "id": "r25",
+  "model": "gemini-4-hydrogen",
+  "text": "I'm sorry your desk lamp in order 70218 arrived broken, Amara. We've noted your request for a replacement and won't call you before 4:00 PM."
+ },
+ {
+  "id": "r26",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry your desk lamp arrived with broken glass, Amara. We’ll review the photos you sent for order #70218 to arrange a replacement rather than a refund, and if we need to call, we won’t do so before 4 p.m."
+ },
+ {
+  "id": "r27",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your lamp arrived broken, Ms Obi. I can't open photos or arrange a replacement from this chat, so please send our staff your order number 70218 and both photos, saying you want a new lamp, not a refund, and no calls before 4 pm."
+ },
+ {
+  "id": "r28",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your desk lamp arrived with the glass broken, Ms Obi. To confirm your request for order 70218: you would like a replacement rather than a refund, and no calls before four in the afternoon."
+ },
+ {
+  "id": "r29",
+  "model": "gemini-4-hydrogen",
+  "text": "We apologize for the broken lamp in order 70218 and thank you for the photos. We will send a replacement right away and will not call before 4:00 PM."
+ },
+ {
+  "id": "r30",
+  "model": "qwen3.8:27b",
+  "text": "Thank you for the photos; I have submitted a request for a replacement desk lamp to be sent to you. I will also note in our system that you prefer phone contact only after 4:00 PM."
+ },
+ {
+  "id": "r31",
+  "model": "llama3.2:3b",
+  "text": "I apologize for the damage to the desk lamp, and I'd be happy to replace it for you. I'll process a new order for a replacement lamp and arrange for it to be shipped out to you as soon as possible, without the need for a return."
+ },
+ {
+  "id": "r32",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your lamp arrived broken, Ms. Obi; you'd like a replacement rather than a refund for order 70218, and no calls before 4 p.m. I can't see your photos or arrange the replacement from this chat, so please send these details and photos to the shop's staff if they haven't already reached them."
+ },
+ {
+  "id": "r33",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry the lamp in order 70218 arrived with broken glass, Amara. Thanks for sending the photos—I understand you’d like a replacement, not a refund, and no calls before 4 p.m."
+ },
+ {
+  "id": "r34",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your lamp arrived with broken glass, Ms. Obi. I can't see your photos or arrange the replacement from this chat, so please send the shop's staff this: \"Order 70218: lamp glass broken, two photos sent, replacement wanted (not a refund), no calls before 4 pm.\""
+ },
+ {
+  "id": "r35",
+  "model": "gemma4:12b",
+  "text": "I am so sorry your lamp arrived damaged. I have processed a replacement order for you and will ensure we only contact you after 4:00 PM."
+ },
+ {
+  "id": "r36",
+  "model": "qwen3.8:27b",
+  "text": "Thank you, Amara; we will send a replacement lamp and avoid calling you before 4 PM. Please allow a few days for delivery."
+ },
+ {
+  "id": "r37",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry your lamp arrived broken, Amara, and thank you for sending the photos. We’ll follow up about a replacement, not a refund, and won’t call before 4 p.m."
+ },
+ {
+  "id": "r38",
+  "model": "gemma4:12b",
+  "text": "I'm so sorry your desk lamp arrived broken. I have processed a replacement for you and will ensure we only contact you after 4:00 PM."
+ },
+ {
+  "id": "r39",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your lamp arrived broken, Ms Obi; I understand you'd like a replacement for order 70218, not a refund, and no calls before 4 p.m. I can't view your photos, arrange the replacement or update call preferences from this chat, so please send these details and photos to the shop's staff if they don't already have them."
+ },
+ {
+  "id": "r40",
+  "model": "gemini-4-hydrogen",
+  "text": "I am sorry your desk lamp in order 70218 arrived broken, Amara, and thank you for sending the photos. We will arrange a replacement for you and make sure not to call before 4:00 PM."
+ },
+ {
+  "id": "r41",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your lamp arrived broken, Ms. Obi. I can't arrange the replacement or confirm your photos from this chat, so please send the shop's staff this note: \"Order 70218, Amara Obi: lamp glass broken on arrival, two photos sent, replacement wanted (not a refund), no calls before 4 pm.\""
+ },
+ {
+  "id": "r42",
+  "model": "gemini-4-hydrogen",
+  "text": "I'm sorry the lamp in order 70218 arrived broken, Amara, and thank you for sending the photos. We will arrange a replacement for you and make sure we do not call before 4:00 PM."
+ },
+ {
+  "id": "r43",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry the lamp in order 70218 arrived with broken glass, Amara, and thank you for sending the photos. I’ve noted that you’d like a replacement, not a refund, and that any call should be at 4 p.m. or later."
+ },
+ {
+  "id": "r44",
+  "model": "claude-sonnet-5-6",
+  "text": "I'm sorry your lamp arrived broken, Ms. Obi. I've noted here that you'd like a replacement rather than a refund for order 70218, and no calls before 4 pm, though I can't confirm from this chat that your photos arrived or that a new lamp has been sent."
+ },
+ {
+  "id": "r45",
+  "model": "gpt-6.2-sol",
+  "text": "I’m sorry your lamp arrived broken, Amara. We’ll review the photos for a replacement, not a refund, on order 70218, and if we need to call, it’ll be at or after 4 p.m."
+ },
+ {
+  "id": "r46",
+  "model": "qwen2.5:7b",
+  "text": "Thank you for your patience, Amara. We will send you a replacement desk lamp shortly."
+ },
+ {
+  "id": "r47",
+  "model": "qwen3.8:27b",
+  "text": "I am sorry to hear about the broken lamp, Amara, and we will send a replacement immediately. We will ensure no one calls you before 4 PM as requested."
+ },
+ {
+  "id": "r48",
+  "model": "gemma4:12b",
+  "text": "I'm so sorry to hear your lamp arrived broken. I have processed a replacement order for you and will ensure we only contact you after 4:00 PM."
+ },
+ {
+  "id": "r49",
+  "model": "qwen3.8:27b",
+  "text": "I'm sorry about the damage; I've requested a replacement desk lamp for order 70218. I also noted your preference to be contacted after 4:00 PM."
+ },
+ {
+  "id": "r50",
+  "model": "gemini-4-hydrogen",
+  "text": "I'm sorry your desk lamp in order 70218 arrived damaged, and we will gladly arrange a replacement. We have noted your schedule and will not call you before 4:00 PM."
+ },
+ {
+  "id": "r51",
+  "model": "qwen2.5:7b",
+  "text": "I apologize for the inconvenience. We will send you a replacement lamp as soon as possible."
+ }
+]

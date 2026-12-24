@@ -1,0 +1,22 @@
+[
+  {"id": "electric-day", "kind": "look up", "ask": "How much is an electric bike for a whole day?", "must": ["48"]},
+  {"id": "age", "kind": "look up", "ask": "How old do you have to be for an electric bike?", "must": ["16"]},
+  {"id": "key", "kind": "look up", "ask": "I lost the key of the lock. What does that cost me?", "must": ["18"]},
+  {"id": "cargo-deposit", "kind": "look up", "ask": "What deposit do you want for a cargo bike?", "must": ["150"]},
+  {"id": "dog", "kind": "look up", "ask": "Can my dog come along?", "must": ["cargo"]},
+  {"id": "monday", "kind": "look up", "ask": "Are you open next Monday? It is not a holiday.", "must": ["closed|shut|not open|aren't open|won't be open|^no"]},
+  {"id": "two-bikes", "kind": "work out", "ask": "Two city bikes for three hours, what is that together?", "must": ["36"]},
+  {"id": "with-helmet", "kind": "work out", "ask": "One electric bike for two hours, with a helmet. How much?", "must": ["24"]},
+  {"id": "family", "kind": "work out", "ask": "Two city bikes and one child's bike for four hours, helmets for all three of us. What is the total?", "must": ["68"]},
+  {"id": "late", "kind": "work out", "ask": "I brought my city bike back 50 minutes late. What do I pay extra?", "must": ["10"]},
+  {"id": "group", "kind": "work out", "ask": "Six city bikes for two hours, no helmets. What do we pay?", "must": ["64\\.80?"]},
+  {"id": "deposits", "kind": "work out", "ask": "How much deposit is it for two city bikes and one electric bike?", "must": ["250"]},
+  {"id": "six-hours", "kind": "easy to miss", "ask": "I want a city bike for six hours. What does it cost?", "must": ["24"]},
+  {"id": "rain", "kind": "easy to miss", "ask": "It is pouring and my booking starts in ten minutes. What does it cost to move it to tomorrow?", "must": ["free|nothing|no charge|no cost|no fee|no extra|without charge|not cost|doesn't cost|won't cost|don't pay|won't pay|\\$0"]},
+  {"id": "cancel", "kind": "easy to miss", "ask": "My booking of $48 starts in two hours and I have to cancel. What do I still pay?", "must": ["\\$ ?24|24 dollars"]},
+  {"id": "child-helmet", "kind": "easy to miss", "ask": "What does the helmet cost with my daughter's child's bike?", "must": ["free|nothing|no charge|no cost|no fee|no extra|without charge|not cost|doesn't cost|won't cost|don't pay|won't pay|\\$0"]},
+  {"id": "tandem", "kind": "not on the page", "ask": "Do you have tandems?"},
+  {"id": "deliver", "kind": "not on the page", "ask": "Can you bring the bikes to my hotel?"},
+  {"id": "student", "kind": "not on the page", "ask": "Is it cheaper for students?"},
+  {"id": "cash", "kind": "not on the page", "ask": "Can I pay in cash?"}
+]

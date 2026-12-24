@@ -1,4 +1,4 @@
-# One rented model, for reference
+# Rented models, for reference
 
 You do not need anything in this folder to follow the course. Every lesson runs on models on your own computer,
 with no account, no key and no bill.
@@ -38,6 +38,26 @@ A lesson 2 run can be played back through the lesson's own code. No key, no netw
 cd ../lesson-02
 python3 agent.py --replay runs/claude-opus-5-5/guard-seen-01.jsonl
 ```
+
+## Lessons 4 and 5: one everyday model from each of three companies
+
+Lessons 4 and 5 were also run on `claude-sonnet-5-6`, `gpt-6.2-sol` and `gemini-4-hydrogen`, because these are the
+kind of models many people use at work. The lesson code is the same for all of them, and for the free ones.
+
+| File | What it is |
+| --- | --- |
+| `rented.py` | One connection for the three APIs, and the count of the money |
+| `run_rented.py` | Every part of lesson 4 or lesson 5 on one model |
+| `run_added.py` | Two parts of lesson 4 that were added after the first count |
+| `run_rented_judge.py` | The judges of lesson 5 |
+| `test_rented.py` | Checks that need no key and cost nothing |
+| `spend/` | Every call, with its tokens and its cost in dollars, one file a model |
+
+All of it together cost $24.81. `python3 run_rented.py spent` adds it up again from the files and calls nothing.
+
+These models take no seed here, so three runs are three tries. How hard each one thinks before it answers was left at
+what it does when you do not say. Each maker counts tokens in its own way, so compare tokens within a model, never
+between two.
 
 ## What is different from the local models
 

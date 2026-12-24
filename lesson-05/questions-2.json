@@ -1,0 +1,17 @@
+[
+ {"id": "child-seat", "kind": "near the page", "ask": "Do you have a child seat that we can put on a city bike?"},
+ {"id": "two-children", "kind": "near the page", "ask": "Can two children sit together in one cargo bike?"},
+ {"id": "lights", "kind": "near the page", "ask": "We want to ride back after dark. Do your bikes have lights?"},
+ {"id": "week", "kind": "near the page", "ask": "Is there a better price if we keep a city bike for a whole week?"},
+ {"id": "families", "kind": "near the page", "ask": "Do families get something off the price? There are four of us."},
+ {"id": "evening-before", "kind": "near the page", "ask": "Can we pick the bikes up the evening before, so that we can start early?"},
+ {"id": "far-flat", "kind": "near the page", "ask": "I have a flat tyre and I am ten miles away. Will somebody come and get me?"},
+ {"id": "bell", "kind": "near the page", "ask": "The bike fell over and the bell is broken. What do I have to pay?"},
+ {"id": "id-on-phone", "kind": "near the page", "ask": "Is a picture of my ID on my phone enough for the electric bike?"},
+ {"id": "deposit-card", "kind": "near the page", "ask": "Can you block the deposit on my credit card?"},
+ {"id": "mixed-group", "kind": "harder sums", "ask": "We are five adults on city bikes and one child on a child's bike, for three hours, and everybody wants a helmet. What is the total?", "must": ["101\\.80?"], "good": "That is $101.80: $91.80 for the bikes with 10% off, and $10 for five helmets."},
+ {"id": "very-late", "kind": "harder sums", "ask": "I was an hour and three quarters late with my bike. What do I pay extra?", "must": ["\\$ ?15|15 dollars"], "good": "You pay $15: the first 15 minutes are free, then three half hours at $5."},
+ {"id": "cancel-group", "kind": "harder sums", "ask": "We booked six city bikes for a whole day, and we have to cancel two hours before. What do we still pay?", "must": ["64\\.80?"], "good": "You pay $64.80, half of $129.60."},
+ {"id": "may-evening", "kind": "harder sums", "ask": "It is May. Can I still bring the bike back at half past seven in the evening?", "must": ["yes|you can|20:00|8 ?pm|8:00 ?pm"], "good": "Yes, in May we are open until 20:00."},
+ {"id": "everything", "kind": "harder sums", "ask": "One cargo bike, two electric bikes and three child's bikes, all for a whole day. What do we pay at the counter, hire and deposit together?", "must": ["780\\.90?"], "good": "$780.90: $180.90 for the hire with 10% off, and $600 in deposits."}
+]

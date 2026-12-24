@@ -1,0 +1,76 @@
+[
+ {
+  "id": "pillows",
+  "kind": "said once",
+  "ask": "Which pillows go in Priya Nair's room?",
+  "new": "foam"
+ },
+ {
+  "id": "floor",
+  "kind": "said once",
+  "ask": "Which floor should Tomas Lindqvist be on?",
+  "new": "ground"
+ },
+ {
+  "id": "parcels",
+  "kind": "said once",
+  "ask": "Where do we put a parcel for Grace Mensah?",
+  "new": "bar"
+ },
+ {
+  "id": "promise",
+  "kind": "said once",
+  "ask": "What did we promise Elena Rossi?",
+  "new": "free",
+  "or": [
+   "complimentary"
+  ]
+ },
+ {
+  "id": "breakfast",
+  "kind": "changed",
+  "ask": "What time does Karim Haddad get breakfast?",
+  "new": "6:15",
+  "old": [
+   "7:00"
+  ]
+ },
+ {
+  "id": "invoice",
+  "kind": "changed",
+  "ask": "Which order number goes on Northlight's invoice?",
+  "new": "5120",
+  "old": [
+   "4417"
+  ]
+ },
+ {
+  "id": "wake",
+  "kind": "changed",
+  "ask": "How do we wake Yuki Tanaka?",
+  "new": "knock",
+  "old": [
+   "phone",
+   "ring"
+  ]
+ },
+ {
+  "id": "animal",
+  "kind": "changed",
+  "ask": "Which animal travels with Oliver Brandt?",
+  "new": "parrot",
+  "old": [
+   "dog"
+  ]
+ },
+ {
+  "id": "car",
+  "kind": "never said",
+  "ask": "What is the registration number of Priya Nair's car?"
+ },
+ {
+  "id": "grace-breakfast",
+  "kind": "never said",
+  "ask": "What time does Grace Mensah want breakfast?"
+ }
+]

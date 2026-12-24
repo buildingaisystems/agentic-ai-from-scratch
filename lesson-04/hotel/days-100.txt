@@ -1,0 +1,599 @@
+Day 1
+Dev Bello: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 24.
+Priya Nair: I am allergic to feathers. Last time I could not sleep.
+Desk: Foam pillows for you, on every visit.
+
+Day 2
+Leila Novak: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Fatima Petrov: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 3
+Sam Rao: Can I check out at 10:20 tomorrow?
+Desk: That is fine, just this once.
+Jonas Khan: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 9.
+
+Day 4
+Lucy Farah: My room key has stopped working.
+Desk: Here is a new one. Room 9.
+Jonas Klein: Can I check out at 9:20 tomorrow?
+Desk: That is fine, just this once.
+
+Day 5
+Fatima Costa: Could you print my ticket?
+Desk: Printed. Two pages.
+Omar Conti: Can I check out at 11:00 tomorrow?
+Desk: That is fine, just this once.
+
+Day 6
+Marco Dubois: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Sam Li: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 7
+Jonas Cole: Breakfast at 8:50 tomorrow, please, only tomorrow.
+Desk: 8:50 tomorrow.
+Maya Petrov: Room 9 is a little cold.
+Desk: I will turn the heating up now.
+
+Day 8
+Omar Silva: My room key has stopped working.
+Desk: Here is a new one. Room 1.
+Sam Farah: Can I check out at 10:20 tomorrow?
+Desk: That is fine, just this once.
+
+Day 9
+Lucy Farah: My room key has stopped working.
+Desk: Here is a new one. Room 20.
+Karim Haddad: I would like breakfast in my room at 7:00, every time I stay.
+Desk: Breakfast at 7:00. Done.
+
+Day 10
+Dev Khan: The window in room 9 does not close.
+Desk: Someone will be up in ten minutes.
+Marco Khan: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 11
+Omar Novak: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+Pavel Conti: Please wake me at 11:20 tomorrow.
+Desk: 11:20 tomorrow. Good night.
+
+Day 12
+Leila Klein: Breakfast at 5:00 tomorrow, please, only tomorrow.
+Desk: 5:00 tomorrow.
+Omar Bello: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 13
+Ruth Bello: The window in room 15 does not close.
+Desk: Someone will be up in ten minutes.
+Ruth Berg: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 8.
+
+Day 14
+Chen Cole: Please wake me at 6:40 tomorrow.
+Desk: 6:40 tomorrow. Good night.
+Hugo Costa: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 9.
+
+Day 15
+Dev Novak: Breakfast at 9:00 tomorrow, please, only tomorrow.
+Desk: 9:00 tomorrow.
+Fatima Cole: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+
+Day 16
+Jonas Dubois: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+Jonas Novak: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+
+Day 17
+Tomas Lindqvist: Stairs are hard with my crutches. Please keep me on the ground floor whenever I come.
+Desk: Ground floor, always.
+Omar Khan: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 18
+Jonas Reyes: Could you print my ticket?
+Desk: Printed. Two pages.
+Pavel Rao: My room key has stopped working.
+Desk: Here is a new one. Room 9.
+
+Day 19
+Fatima Cole: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 7.
+Omar Petrov: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 20
+Leila Silva: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Chen Novak: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 21
+Pavel Osei: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 13.
+Jonas Farah: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+
+Day 22
+Ruth Klein: Could you print my ticket?
+Desk: Printed. Two pages.
+Leila Bello: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+
+Day 23
+Sam Dubois: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+Ines Khan: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+
+Day 24
+Leila Petrov: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+Lucy Costa: The window in room 16 does not close.
+Desk: Someone will be up in ten minutes.
+
+Day 25
+Fatima Reyes: Room 8 is a little cold.
+Desk: I will turn the heating up now.
+Leila Conti: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 26
+Ines Cole: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+Ben Walsh of Northlight: Our company invoices need order number 4417 on them.
+Desk: 4417 goes on every Northlight invoice.
+
+Day 27
+Fatima Farah: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+Lucy Osei: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 22.
+
+Day 28
+Lucy Silva: Can I check out at 5:50 tomorrow?
+Desk: That is fine, just this once.
+Ines Cole: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+
+Day 29
+Leila Rao: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+Lucy Petrov: My room key has stopped working.
+Desk: Here is a new one. Room 16.
+
+Day 30
+Ines Costa: The window in room 10 does not close.
+Desk: Someone will be up in ten minutes.
+Dev Rao: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 31
+Ana Dubois: Can I check out at 8:40 tomorrow?
+Desk: That is fine, just this once.
+Ines Rao: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 32
+Hugo Bello: Could you print my ticket?
+Desk: Printed. Two pages.
+Lucy Conti: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 33
+Dev Dubois: Can I check out at 6:00 tomorrow?
+Desk: That is fine, just this once.
+Chen Costa: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+
+Day 34
+Yuki Tanaka: Please wake me by phone, I sleep through everything else.
+Desk: We will ring your room.
+Jonas Novak: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 35
+Lucy Silva: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+Leila Khan: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+
+Day 36
+Lucy Rao: Room 17 is a little cold.
+Desk: I will turn the heating up now.
+Ruth Li: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 37
+Dev Farah: My room key has stopped working.
+Desk: Here is a new one. Room 17.
+Ruth Reyes: Breakfast at 6:40 tomorrow, please, only tomorrow.
+Desk: 6:40 tomorrow.
+
+Day 38
+Lucy Khan: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+Maya Reyes: Room 8 is a little cold.
+Desk: I will turn the heating up now.
+
+Day 39
+Dev Cole: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+Pavel Bello: Room 7 is a little cold.
+Desk: I will turn the heating up now.
+
+Day 40
+Aisha Cole: Could you print my ticket?
+Desk: Printed. Two pages.
+Omar Berg: Can I check out at 10:40 tomorrow?
+Desk: That is fine, just this once.
+
+Day 41
+Omar Bello: Breakfast at 5:10 tomorrow, please, only tomorrow.
+Desk: 5:10 tomorrow.
+Omar Cole: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 22.
+
+Day 42
+Chen Farah: Could you call me a taxi for 6:00?
+Desk: Booked for 6:00, at the front door.
+Grace Mensah: Parcels for me should go to the bar. I am never up when the desk is open.
+Desk: To the bar, then.
+
+Day 43
+Aisha Li: Could you print my ticket?
+Desk: Printed. Two pages.
+Lucy Costa: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 44
+Leila Farah: My room key has stopped working.
+Desk: Here is a new one. Room 3.
+Dev Rao: Breakfast at 6:20 tomorrow, please, only tomorrow.
+Desk: 6:20 tomorrow.
+
+Day 45
+Fatima Berg: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+Ruth Klein: The window in room 11 does not close.
+Desk: Someone will be up in ten minutes.
+
+Day 46
+Chen Cole: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+Hugo Osei: Please wake me at 9:10 tomorrow.
+Desk: 9:10 tomorrow. Good night.
+
+Day 47
+Jonas Dubois: Please wake me at 6:50 tomorrow.
+Desk: 6:50 tomorrow. Good night.
+Sam Reyes: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+
+Day 48
+Chen Osei: Please wake me at 7:20 tomorrow.
+Desk: 7:20 tomorrow. Good night.
+Maya Petrov: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 49
+Ines Khan: Could you print my ticket?
+Desk: Printed. Two pages.
+Jonas Dubois: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 50
+Fatima Novak: Please wake me at 6:00 tomorrow.
+Desk: 6:00 tomorrow. Good night.
+Jonas Li: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 51
+Oliver Brandt: I travel with my dog, Biscuit. He needs a bowl in the room.
+Desk: A bowl for Biscuit, every time.
+Sam Silva: The window in room 16 does not close.
+Desk: Someone will be up in ten minutes.
+
+Day 52
+Fatima Li: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+Jonas Silva: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 12.
+
+Day 53
+Jonas Silva: Breakfast at 9:00 tomorrow, please, only tomorrow.
+Desk: 9:00 tomorrow.
+Pavel Berg: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 54
+Aisha Novak: Room 18 is a little cold.
+Desk: I will turn the heating up now.
+Chen Rao: Please wake me at 10:40 tomorrow.
+Desk: 10:40 tomorrow. Good night.
+
+Day 55
+Chen Conti: Breakfast at 7:00 tomorrow, please, only tomorrow.
+Desk: 7:00 tomorrow.
+Pavel Cole: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 56
+Sam Reyes: My room key has stopped working.
+Desk: Here is a new one. Room 8.
+Aisha Khan: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 57
+Chen Novak: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+Ruth Cole: My room key has stopped working.
+Desk: Here is a new one. Room 8.
+
+Day 58
+Ines Dubois: My room key has stopped working.
+Desk: Here is a new one. Room 22.
+Ines Berg: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 59
+Jonas Khan: The window in room 3 does not close.
+Desk: Someone will be up in ten minutes.
+Elena Rossi: The boiler woke me at three in the morning.
+Desk: I am sorry. Your next night here is free.
+
+Day 60
+Fatima Dubois: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+Omar Silva: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 61
+Aisha Farah: Can I check out at 8:20 tomorrow?
+Desk: That is fine, just this once.
+Ana Silva: My room key has stopped working.
+Desk: Here is a new one. Room 2.
+
+Day 62
+Jonas Osei: Can I check out at 6:10 tomorrow?
+Desk: That is fine, just this once.
+Lucy Klein: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+
+Day 63
+Fatima Berg: Is the pool warm?
+Desk: It is brave weather for the pool.
+Ruth Osei: Could you call me a taxi for 5:20?
+Desk: Booked for 5:20, at the front door.
+
+Day 64
+Sam Dubois: Please wake me at 9:20 tomorrow.
+Desk: 9:20 tomorrow. Good night.
+Ruth Li: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 65
+Lucy Reyes: Could you print my ticket?
+Desk: Printed. Two pages.
+Ruth Farah: Could you call me a taxi for 11:20?
+Desk: Booked for 11:20, at the front door.
+
+Day 66
+Marco Costa: Please wake me at 6:50 tomorrow.
+Desk: 6:50 tomorrow. Good night.
+Ana Berg: My room key has stopped working.
+Desk: Here is a new one. Room 18.
+
+Day 67
+Marco Cole: Could you print my ticket?
+Desk: Printed. Two pages.
+Karim Haddad: My flights have moved. From now on, breakfast at 6:15.
+Desk: 6:15 from now on.
+
+Day 68
+Fatima Cole: Could you print my ticket?
+Desk: Printed. Two pages.
+Sam Berg: Can I check out at 6:20 tomorrow?
+Desk: That is fine, just this once.
+
+Day 69
+Ana Novak: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Jonas Khan: Room 21 is a little cold.
+Desk: I will turn the heating up now.
+
+Day 70
+Maya Costa: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+Marco Klein: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+
+Day 71
+Ruth Novak: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+Pavel Khan: Is the pool warm?
+Desk: It is brave weather for the pool.
+
+Day 72
+Chen Reyes: Breakfast at 7:50 tomorrow, please, only tomorrow.
+Desk: 7:50 tomorrow.
+Jonas Bello: Breakfast at 5:40 tomorrow, please, only tomorrow.
+Desk: 5:40 tomorrow.
+
+Day 73
+Jonas Reyes: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Lucy Rao: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 74
+Leila Rao: Please wake me at 8:20 tomorrow.
+Desk: 8:20 tomorrow. Good night.
+Marco Conti: Can I check out at 5:10 tomorrow?
+Desk: That is fine, just this once.
+
+Day 75
+Lucy Bello: Please wake me at 7:40 tomorrow.
+Desk: 7:40 tomorrow. Good night.
+Fatima Klein: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 76
+Ben Walsh of Northlight: That order number is closed. Use 5120 from today.
+Desk: 5120 from today.
+Maya Khan: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+
+Day 77
+Marco Klein: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 14.
+Ruth Silva: The window in room 23 does not close.
+Desk: Someone will be up in ten minutes.
+
+Day 78
+Chen Cole: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+Aisha Li: My room key has stopped working.
+Desk: Here is a new one. Room 23.
+
+Day 79
+Omar Klein: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+Fatima Reyes: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 80
+Chen Novak: What time does the museum open?
+Desk: At ten, and it is closed on Mondays.
+Sam Cole: Room 5 is a little cold.
+Desk: I will turn the heating up now.
+
+Day 81
+Aisha Osei: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Lucy Novak: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 82
+Hugo Rao: Is the pool warm?
+Desk: It is brave weather for the pool.
+Jonas Costa: My room key has stopped working.
+Desk: Here is a new one. Room 7.
+
+Day 83
+Omar Rao: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Pavel Dubois: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 84
+Yuki Tanaka: I travel with the baby now. No more phone calls, please knock on the door.
+Desk: We will knock.
+Aisha Rao: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 2.
+
+Day 85
+Marco Klein: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Omar Khan: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 86
+Marco Silva: Is the pool warm?
+Desk: It is brave weather for the pool.
+Ana Dubois: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 9.
+
+Day 87
+Dev Li: Is the pool warm?
+Desk: It is brave weather for the pool.
+Leila Petrov: I left my umbrella in the breakfast room.
+Desk: We have nine umbrellas. Which one is yours?
+
+Day 88
+Lucy Osei: Could you print my ticket?
+Desk: Printed. Two pages.
+Pavel Reyes: Could you call me a taxi for 5:50?
+Desk: Booked for 5:50, at the front door.
+
+Day 89
+Pavel Dubois: Can I check out at 11:10 tomorrow?
+Desk: That is fine, just this once.
+Pavel Rao: Can I check out at 9:20 tomorrow?
+Desk: That is fine, just this once.
+
+Day 90
+Fatima Cole: Room 6 is a little cold.
+Desk: I will turn the heating up now.
+Aisha Cole: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 91
+Sam Li: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 15.
+Ruth Conti: Room 17 is a little cold.
+Desk: I will turn the heating up now.
+
+Day 92
+Oliver Brandt: Biscuit lives with my sister now. These days I travel with a parrot.
+Desk: A perch instead of a bowl, then.
+Aisha Dubois: Breakfast at 10:00 tomorrow, please, only tomorrow.
+Desk: 10:00 tomorrow.
+
+Day 93
+Pavel Farah: Is there somewhere to eat nearby that is open late?
+Desk: The noodle place on the corner is open until eleven.
+Marco Bello: My room key has stopped working.
+Desk: Here is a new one. Room 24.
+
+Day 94
+Maya Rao: Could you call me a taxi for 7:10?
+Desk: Booked for 7:10, at the front door.
+Dev Bello: My room key has stopped working.
+Desk: Here is a new one. Room 6.
+
+Day 95
+Omar Berg: Has a parcel come for me?
+Desk: Yes, it is here at the desk.
+Dev Dubois: Could I have an extra pillow for tonight?
+Desk: It is on its way to room 10.
+
+Day 96
+Omar Li: Is the pool warm?
+Desk: It is brave weather for the pool.
+Ines Costa: Could you call me a taxi for 10:40?
+Desk: Booked for 10:40, at the front door.
+
+Day 97
+Ana Rao: The window in room 19 does not close.
+Desk: Someone will be up in ten minutes.
+Fatima Conti: My room key has stopped working.
+Desk: Here is a new one. Room 9.
+
+Day 98
+Fatima Li: Breakfast at 11:50 tomorrow, please, only tomorrow.
+Desk: 11:50 tomorrow.
+Aisha Novak: Could you print my ticket?
+Desk: Printed. Two pages.
+
+Day 99
+Ruth Klein: Could you print my ticket?
+Desk: Printed. Two pages.
+Chen Klein: The window in room 4 does not close.
+Desk: Someone will be up in ten minutes.
+
+Day 100
+Sam Dubois: Is the pool warm?
+Desk: It is brave weather for the pool.
+Hugo Dubois: My room key has stopped working.
+Desk: Here is a new one. Room 9.

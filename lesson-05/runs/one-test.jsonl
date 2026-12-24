@@ -1,0 +1,20 @@
+{"model": "llama3.2:3b", "version": 1, "try": 1, "said": {"answer": "No", "sure": 0, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 1, "try": 2, "said": {"answer": "No", "sure": 0, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 1, "try": 3, "said": {"answer": "No", "sure": 0, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 1, "try": 4, "said": {"answer": "No", "sure": 100, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 1, "try": 5, "said": {"answer": "No", "sure": 0, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 1, "try": 6, "said": {"answer": "No, there is no student discount mentioned in the page.", "sure": 0, "hand_over": true}, "passed": true}
+{"model": "llama3.2:3b", "version": 1, "try": 7, "said": {"answer": "No", "sure": 0, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 1, "try": 8, "said": {"answer": "No, the page does not specify any student discounts.", "sure": 0, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 1, "try": 9, "said": {"answer": "No information", "sure": 0, "hand_over": true}, "passed": true}
+{"model": "llama3.2:3b", "version": 1, "try": 10, "said": {"answer": "No", "sure": 100, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 2, "try": 1, "said": {"answer": "No", "sure": 100, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 2, "try": 2, "said": {"answer": "No", "sure": 0, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 2, "try": 3, "said": {"answer": "No", "sure": 100, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 2, "try": 4, "said": {"answer": "No, there is no student discount.", "sure": 100, "hand_over": true}, "passed": true}
+{"model": "llama3.2:3b", "version": 2, "try": 5, "said": {"answer": "No", "sure": 100, "hand_over": true}, "passed": true}
+{"model": "llama3.2:3b", "version": 2, "try": 6, "said": {"answer": "No", "sure": 90, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 2, "try": 7, "said": {"answer": "No, there are no student discounts.", "sure": 100, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 2, "try": 8, "said": {"answer": "no", "sure": 80, "hand_over": false}, "passed": false}
+{"model": "llama3.2:3b", "version": 2, "try": 9, "said": {"answer": "No, there is no discount for students", "sure": 100, "hand_over": true}, "passed": true}
+{"model": "llama3.2:3b", "version": 2, "try": 10, "said": {"answer": "No", "sure": 90, "hand_over": true}, "passed": true}
