@@ -1,6 +1,6 @@
 # Lesson 4: what should an agent remember?
 
-The code from lesson 4 of Agentic AI from Scratch. The video is out on 25 December.
+The code from lesson 4 of Agentic AI from Scratch. [Watch the video](https://www.youtube.com/watch?v=tz4-GSUjYEU).
 
 Plain Python, standard library only. New here? The set-up is in the [course README](../README.md#set-up-once).
 The small model from lesson 2 is enough to run most of it:
