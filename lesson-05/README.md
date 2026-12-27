@@ -1,6 +1,6 @@
 # Lesson 5: does it work?
 
-The code from lesson 5 of Agentic AI from Scratch. The video is out on 27 December.
+The code from lesson 5 of Agentic AI from Scratch. [Watch the video](https://www.youtube.com/watch?v=XpAR3zFNynE).
 
 Plain Python, standard library only. New here? The set-up is in the [course README](../README.md#set-up-once).
 The small model from lesson 2 is enough to run your own test:
