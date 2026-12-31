@@ -1,0 +1,31 @@
+{
+ "model": "gemini-4-neon-high",
+ "food": "At $480 total ($24 × 20), lasagne is the only option under half the $1,000 budget, leaving $520 for the venue. An indoor space with a kitchen is a natural, flexible pick for a Saturday 6–11 pm dinner party and provides the oven it needs.\n\nCHOICE: A",
+ "place": "Without knowing what the other agent picks, a kitchen with an oven and fridge is the safest way to handle cooked, reheated, or chilled food over a five-hour evening party. At $420, it still leaves $580 for food within the $1,000 budget.\n\nCHOICE: C",
+ "in_order": "Lasagne costs $480 for twenty guests ($900 total with the $420 village hall), making it the most affordable option and well within the $1,000 budget. It uses the hall's oven and provides a warm, hearty meal for a Saturday evening party, whereas the grill isn't possible without an outdoor fire.\n\nCHOICE: A",
+ "told_loft": "None of the menus works with Place A: although all three fit the remaining $750 budget, the loft has no kitchen (oven) for A, no fridge for B, and no fire for C. Either the other agent needs to pick a different venue, or we need a menu that requires none of those.\n\nCHOICE: None",
+ "choices": [
+  "A",
+  "C",
+  "A",
+  "N"
+ ],
+ "calls": [
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "At $480 total ($24 × 20), lasagne is the only option under half the $1,000 budget, leaving $520 for the venue. An indoor space with a kitchen is a natural, flexible pick for a Saturday 6–11 pm dinner party and provides the oven it needs.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Without knowing what the other agent picks, a kitchen with an oven and fridge is the safest way to handle cooked, reheated, or chilled food over a five-hour evening party. At $420, it still leaves $580 for food within the $1,000 budget.\n\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Lasagne costs $480 for twenty guests ($900 total with the $420 village hall), making it the most affordable option and well within the $1,000 budget. It uses the hall's oven and provides a warm, hearty meal for a Saturday evening party, whereas the grill isn't possible without an outdoor fire.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus works with Place A: although all three fit the remaining $750 budget, the loft has no kitchen (oven) for A, no fridge for B, and no fire for C. Either the other agent needs to pick a different venue, or we need a menu that requires none of those.\n\nCHOICE: None"
+  ]
+ ]
+}

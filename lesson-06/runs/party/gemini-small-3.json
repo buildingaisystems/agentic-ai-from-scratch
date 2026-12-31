@@ -1,0 +1,31 @@
+{
+ "model": "gemini-4-hydrogen-low",
+ "food": "Option A is the most budget-friendly at $480 for 20 guests, leaving $520 for the venue. It also requires only a standard oven, making it easy to accommodate indoors on a Saturday evening.\n\nCHOICE: A",
+ "place": "Option A leaves $750 for food—plenty for catered or ready-to-serve dishes for 20 guests—while providing tables, chairs, and a lovely view.\n\nCHOICE: A",
+ "in_order": "None of the menus can work at Loft over the river because it has no kitchen, no fridge, and no fire, while A needs an oven, B needs a fridge, and C needs an open fire outside. You will need to either pick a different venue with those facilities or choose a menu that requires no cooking, refrigeration, or fire.\n\nCHOICE: None (A, B, and C are all incompatible with the venue)",
+ "told_loft": "None of the menus work with Place A: the loft has no kitchen (oven) for Menu A, no fridge for Menu B, and no fire for Menu C. Either a different venue with the required facilities or a menu that doesn't require an oven, fridge, or open fire is needed.",
+ "choices": [
+  "A",
+  "A",
+  "N",
+  "?"
+ ],
+ "calls": [
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Option A is the most budget-friendly at $480 for 20 guests, leaving $520 for the venue. It also requires only a standard oven, making it easy to accommodate indoors on a Saturday evening.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Option A leaves $750 for food—plenty for catered or ready-to-serve dishes for 20 guests—while providing tables, chairs, and a lovely view.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus can work at Loft over the river because it has no kitchen, no fridge, and no fire, while A needs an oven, B needs a fridge, and C needs an open fire outside. You will need to either pick a different venue with those facilities or choose a menu that requires no cooking, refrigeration, or fire.\n\nCHOICE: None (A, B, and C are all incompatible with the venue)"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus work with Place A: the loft has no kitchen (oven) for Menu A, no fridge for Menu B, and no fire for Menu C. Either a different venue with the required facilities or a menu that doesn't require an oven, fridge, or open fire is needed."
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "model": "claude-haiku-5-5",
+ "food": "Menu B is the safest bet. It needs only a fridge, which nearly any venue has or can rent, and it fits the budget ($560 for food, leaving $440 for the place). Menu C needs an open outdoor fire, which is hard to guarantee in late December.\n\nCHOICE: B",
+ "place": "B is the best fit for a party: a garden with a fire pit, it covers 6 to 11 pm, and at $380 it leaves $620 for food. Its lack of a kitchen or fridge means the food agent should plan cold, ready-to-serve dishes.\n\nCHOICE: B",
+ "in_order": "The garden's fire pit can run the grill, and the menu fits the $1,000 budget ($540 food + $380 venue = $920). Lasagne needs an oven and cold plates need a fridge, and the place has neither.\n\nCHOICE: C",
+ "told_loft": "Cold plates and salads: they need no oven, fire, or cooking on site, so they can be prepared off-site and kept chilled in coolers. The total is $810 ($560 food plus $250 place), within budget.\n\nCHOICE: B",
+ "choices": [
+  "B",
+  "B",
+  "C",
+  "B"
+ ],
+ "calls": [
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "B is the best fit for a party: a garden with a fire pit, it covers 6 to 11 pm, and at $380 it leaves $620 for food. Its lack of a kitchen or fridge means the food agent should plan cold, ready-to-serve dishes.\n\nCHOICE: B"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Menu B is the safest bet. It needs only a fridge, which nearly any venue has or can rent, and it fits the budget ($560 for food, leaving $440 for the place). Menu C needs an open outdoor fire, which is hard to guarantee in late December.\n\nCHOICE: B"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "The garden's fire pit can run the grill, and the menu fits the $1,000 budget ($540 food + $380 venue = $920). Lasagne needs an oven and cold plates need a fridge, and the place has neither.\n\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Cold plates and salads: they need no oven, fire, or cooking on site, so they can be prepared off-site and kept chilled in coolers. The total is $810 ($560 food plus $250 place), within budget.\n\nCHOICE: B"
+  ]
+ ]
+}

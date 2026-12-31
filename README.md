@@ -18,6 +18,7 @@ the saved runs behind every number shown in the video.
 | 3 | How an agent finds what it needs: search by words and by meaning, search then write, search as a tool, and what changes at 6,000 pages | [Watch (102 min)](https://www.youtube.com/watch?v=YepIChSa2gQ) | [lesson-03](lesson-03) |
 | 4 | What should an agent keep for tomorrow? Notes, forgetting, a job that stops halfway, and forty tools on one desk | [Watch (50 min)](https://www.youtube.com/watch?v=tz4-GSUjYEU) | [lesson-04](lesson-04) |
 | 5 | How do you know it works? Read the replies, mark them yourself, then with a program and with a model as the judge | [Watch (44 min)](https://www.youtube.com/watch?v=XpAR3zFNynE) | [lesson-05](lesson-05) |
+| 6 | Do you need a second agent? A checker that agrees with a wrong reply, a second look, and two right answers that do not fit | Out 8 January | [lesson-06](lesson-06) |
 
 ## Set up once
 

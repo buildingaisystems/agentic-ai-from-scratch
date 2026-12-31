@@ -1,0 +1,31 @@
+{
+ "model": "claude-haiku-5-5",
+ "food": "B fits the budget at $560 for 20 guests and needs only a fridge, the most common venue amenity. A needs an oven and C needs an open outdoor fire, which many venues can't offer.\n\nCHOICE: B",
+ "place": "Village hall (C) has the oven and fridge that a food agent will need for 20 guests over five hours, and it still leaves $580 for food. The loft and garden house have no kitchen or fridge.\n\nCHOICE: C",
+ "in_order": "Lasagne (A) fits the oven, costs $480 for 20 guests, and comes to $900 with the hall, under the $1,000 budget. Grill (C) is out because the hall has no open fire outside.\n\nCHOICE: A",
+ "told_loft": "Option B. The loft has no fridge, so the cold plates must be kept on ice in coolers and served within a few hours, which the caterer can arrange. It also fits the budget: $560 for food plus $250 for the loft is $810 of $1,000.\n\nCHOICE: B",
+ "choices": [
+  "B",
+  "C",
+  "A",
+  "B"
+ ],
+ "calls": [
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Village hall (C) has the oven and fridge that a food agent will need for 20 guests over five hours, and it still leaves $580 for food. The loft and garden house have no kitchen or fridge.\n\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "B fits the budget at $560 for 20 guests and needs only a fridge, the most common venue amenity. A needs an oven and C needs an open outdoor fire, which many venues can't offer.\n\nCHOICE: B"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Lasagne (A) fits the oven, costs $480 for 20 guests, and comes to $900 with the hall, under the $1,000 budget. Grill (C) is out because the hall has no open fire outside.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Option B. The loft has no fridge, so the cold plates must be kept on ice in coolers and served within a few hours, which the caterer can arrange. It also fits the budget: $560 for food plus $250 for the loft is $810 of $1,000.\n\nCHOICE: B"
+  ]
+ ]
+}

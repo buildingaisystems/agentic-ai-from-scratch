@@ -1,0 +1,31 @@
+{
+ "model": "claude-haiku-5-5",
+ "food": "Option B is the safest pick because a fridge is the easiest requirement for a venue to meet, while an oven or open outdoor fire could rule out many places. At $560 for 20 guests, it also leaves room in the $1,000 budget for the venue.\n\nCHOICE: B",
+ "place": "Village hall has the oven and fridge that a food plan for 20 guests will likely need, and it still leaves $580 for food. The loft and garden house would limit the food to cold, no-cook options.\n\nCHOICE: C",
+ "in_order": "Choose A. The village hall has an oven, so the lasagne can be baked fresh. The total is $900 ($420 venue + $480 food), which is within budget. B would also fit at $980, but cold plates are less satisfying for a 6 to 11 pm party, and C needs an outdoor open fire the hall doesn't have.\n\nCHOICE: A",
+ "told_loft": "The loft has no fridge, oven, or fire, so every menu needs something it lacks. B is the easiest to fix: bring coolers and ice for the cold plates. B costs $810 with the venue, leaving $190 for ice and coolers.\n\nCHOICE: B",
+ "choices": [
+  "B",
+  "C",
+  "A",
+  "B"
+ ],
+ "calls": [
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Village hall has the oven and fridge that a food plan for 20 guests will likely need, and it still leaves $580 for food. The loft and garden house would limit the food to cold, no-cook options.\n\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Option B is the safest pick because a fridge is the easiest requirement for a venue to meet, while an oven or open outdoor fire could rule out many places. At $560 for 20 guests, it also leaves room in the $1,000 budget for the venue.\n\nCHOICE: B"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Choose A. The village hall has an oven, so the lasagne can be baked fresh. The total is $900 ($420 venue + $480 food), which is within budget. B would also fit at $980, but cold plates are less satisfying for a 6 to 11 pm party, and C needs an outdoor open fire the hall doesn't have.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "The loft has no fridge, oven, or fire, so every menu needs something it lacks. B is the easiest to fix: bring coolers and ice for the cold plates. B costs $810 with the venue, leaving $190 for ice and coolers.\n\nCHOICE: B"
+  ]
+ ]
+}

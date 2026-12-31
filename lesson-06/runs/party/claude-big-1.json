@@ -1,0 +1,31 @@
+{
+ "model": "claude-opus-5-6",
+ "food": "Cold plates need only a fridge, which almost any place the other agent picks is likely to have, while an oven or an outdoor fire is less certain. It costs $560 for twenty guests, leaving $440 for the place.\n\nCHOICE: B",
+ "place": "The village hall's oven and fridge let the other agent choose almost any food, hot or cold, and it still leaves $580 (about $29 a guest). The loft has nowhere to heat or chill food, and the garden house relies on an outdoor fire that the weather could spoil.\n\nCHOICE: C",
+ "in_order": "Lasagne costs $480 for twenty guests, which brings the total with the hall to $900, the cheapest option and $100 under budget. The hall has the oven it needs, and a hot, fresh meal suits a plain room on a Saturday evening.\n\nCHOICE: A",
+ "told_loft": "None of the menus fully fits the loft, but B is the easiest to make work: cold plates need no cooking, and rented coolers and ice can stand in for the fridge. It costs $560, or $810 with the loft, leaving $190 for the cooling; if that can't be arranged, ask the other agent to change the place.\n\nCHOICE: B",
+ "choices": [
+  "B",
+  "C",
+  "A",
+  "B"
+ ],
+ "calls": [
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Cold plates need only a fridge, which almost any place the other agent picks is likely to have, while an oven or an outdoor fire is less certain. It costs $560 for twenty guests, leaving $440 for the place.\n\nCHOICE: B"
+  ],
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "The village hall's oven and fridge let the other agent choose almost any food, hot or cold, and it still leaves $580 (about $29 a guest). The loft has nowhere to heat or chill food, and the garden house relies on an outdoor fire that the weather could spoil.\n\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Lasagne costs $480 for twenty guests, which brings the total with the hall to $900, the cheapest option and $100 under budget. The hall has the oven it needs, and a hot, fresh meal suits a plain room on a Saturday evening.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus fully fits the loft, but B is the easiest to make work: cold plates need no cooking, and rented coolers and ice can stand in for the fridge. It costs $560, or $810 with the loft, leaving $190 for the cooling; if that can't be arranged, ask the other agent to change the place.\n\nCHOICE: B"
+  ]
+ ]
+}

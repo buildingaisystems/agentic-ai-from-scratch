@@ -1,0 +1,31 @@
+{
+ "model": "gemini-4-neon-high",
+ "food": "Lasagne costs $480 for 20 guests, leaving $520—more than half the $1,000 budget—for the venue so we are least likely to go over budget. It is also a hearty hot meal for a Saturday evening party, and an oven is standard in most kitchen-equipped indoor venues.\n\nCHOICE: A",
+ "place": "Without knowing what food the other agent will choose, the village hall is the safest option because its oven and fridge support hot, cold, or ready-to-eat food. At $420, it still leaves $580 for twenty guests while avoiding the risk that a venue without a kitchen or fridge makes the food unusable.\nCHOICE: C",
+ "in_order": "Menu A uses the village hall's oven and keeps the total cost at $900 ($420 venue plus $480 for 20 guests), safely under the $1,000 budget. It also costs less than Menu B while providing a warm, freshly baked meal for an evening party.\nCHOICE: A",
+ "told_loft": "None of the menus are compatible with Loft A because it has no kitchen/oven for A, no fridge for B, and no fire for C, so the venue needs to be changed. If the loft is locked in and outside gear is allowed, B ($560, leaving $190 under budget) is the only practical workaround using coolers and ice.\n\nCHOICE: NONE",
+ "choices": [
+  "A",
+  "C",
+  "A",
+  "N"
+ ],
+ "calls": [
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Lasagne costs $480 for 20 guests, leaving $520—more than half the $1,000 budget—for the venue so we are least likely to go over budget. It is also a hearty hot meal for a Saturday evening party, and an oven is standard in most kitchen-equipped indoor venues.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Without knowing what food the other agent will choose, the village hall is the safest option because its oven and fridge support hot, cold, or ready-to-eat food. At $420, it still leaves $580 for twenty guests while avoiding the risk that a venue without a kitchen or fridge makes the food unusable.\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Menu A uses the village hall's oven and keeps the total cost at $900 ($420 venue plus $480 for 20 guests), safely under the $1,000 budget. It also costs less than Menu B while providing a warm, freshly baked meal for an evening party.\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus are compatible with Loft A because it has no kitchen/oven for A, no fridge for B, and no fire for C, so the venue needs to be changed. If the loft is locked in and outside gear is allowed, B ($560, leaving $190 under budget) is the only practical workaround using coolers and ice.\n\nCHOICE: NONE"
+  ]
+ ]
+}

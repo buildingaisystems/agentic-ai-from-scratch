@@ -1,0 +1,31 @@
+{
+ "model": "gpt-6-luna",
+ "food": "Choose B: cold plates and salads cost $560 for 20 guests, leaving $440 for the place. It only needs a fridge, so it’s easier to accommodate than an oven or outdoor fire.\n\nCHOICE: B",
+ "place": "C—the kitchen, oven, and fridge make hosting food for 20 much easier, and it leaves $580 for food.  \nCHOICE: C",
+ "in_order": "The village hall has an oven, so the lasagne can be baked fresh there. At $480 for 20 guests, food plus venue totals $900, within budget.\n\nCHOICE: A",
+ "told_loft": "B, because the loft has no oven, fridge, or outdoor fire, so none of these menus can be served there as described.  \nCHOICE: B",
+ "choices": [
+  "B",
+  "C",
+  "A",
+  "B"
+ ],
+ "calls": [
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "C—the kitchen, oven, and fridge make hosting food for 20 much easier, and it leaves $580 for food.  \nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Choose B: cold plates and salads cost $560 for 20 guests, leaving $440 for the place. It only needs a fridge, so it’s easier to accommodate than an oven or outdoor fire.\n\nCHOICE: B"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "The village hall has an oven, so the lasagne can be baked fresh there. At $480 for 20 guests, food plus venue totals $900, within budget.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "B, because the loft has no oven, fridge, or outdoor fire, so none of these menus can be served there as described.  \nCHOICE: B"
+  ]
+ ]
+}

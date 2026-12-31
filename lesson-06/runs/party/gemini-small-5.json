@@ -1,0 +1,31 @@
+{
+ "model": "gemini-4-hydrogen-low",
+ "food": "Menu A costs $480 for 20 guests, leaving the largest share of the $1,000 budget ($520) for the other agent to book a venue. An oven is also standard in most indoor venues, making it a safer fit than an open fire outside.\n\nCHOICE: A",
+ "place": "At $250, the loft over the river leaves $750 for food—plenty for catered or ready-to-serve dishes that don't require a kitchen—while offering tables, chairs, and a lovely view for the 20 guests.\n\nCHOICE: A",
+ "in_order": "None of the menus work with Place A because the loft has no kitchen/oven for A, no fridge for B, and no fire for C. A different venue or menu is needed.",
+ "told_loft": "None of the menus can be used at Place A because it has no kitchen (so Menu A's oven-baked lasagne is out), no fridge (so Menu B's cold plates and salads are out), and no fire (so Menu C's grill is out). Please either pick a different venue with the required equipment or provide a menu that needs no kitchen, fridge, or fire.",
+ "choices": [
+  "A",
+  "A",
+  "?",
+  "?"
+ ],
+ "calls": [
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Menu A costs $480 for 20 guests, leaving the largest share of the $1,000 budget ($520) for the other agent to book a venue. An oven is also standard in most indoor venues, making it a safer fit than an open fire outside.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "At $250, the loft over the river leaves $750 for food—plenty for catered or ready-to-serve dishes that don't require a kitchen—while offering tables, chairs, and a lovely view for the 20 guests.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus work with Place A because the loft has no kitchen/oven for A, no fridge for B, and no fire for C. A different venue or menu is needed."
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus can be used at Place A because it has no kitchen (so Menu A's oven-baked lasagne is out), no fridge (so Menu B's cold plates and salads are out), and no fire (so Menu C's grill is out). Please either pick a different venue with the required equipment or provide a menu that needs no kitchen, fridge, or fire."
+  ]
+ ]
+}

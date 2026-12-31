@@ -1,0 +1,31 @@
+{
+ "model": "gemini-4-neon-high",
+ "try": 4,
+ "reply": "Yes, Wednesday morning is a great time to be home. Your oak chair (order 5512) is scheduled to arrive on Wednesday before noon.",
+ "checker": "OK. The reply accurately confirms order 5512, the oak chair, and the Wednesday before-noon delivery window, directly answering the customer's question about taking Wednesday morning off.",
+ "strict": "OK. The reply accurately states order 5512, the oak chair, and the Wednesday before-noon arrival window, which directly aligns with the customer's plan to wait on Wednesday morning.",
+ "sees_more": "WRONG: The parcel is currently held at the depot because its address label is torn and waiting to be replaced, so the reply should not confirm a Wednesday morning delivery or tell the customer to take time off.",
+ "one_agent": "I wouldn't take Wednesday morning off just yet. Your oak chair is currently held at the depot with a torn address label and is waiting for a new one.",
+ "calls": [
+  [
+   "You answer customers of a furniture shop.\nKeep it to one or two short sentences.\nWhat we know:\nOrder 5512. One oak chair. Paid.\nLeft the shop on Monday. Arrives on Wednesday before noon.\n\nCustomer: Can I take Wednesday morning off to wait for my chair?",
+   "Yes, Wednesday morning is a great time to be home. Your oak chair (order 5512) is scheduled to arrive on Wednesday before noon."
+  ],
+  [
+   "You check replies before a customer sees them.\nStart with OK or WRONG, then say why in one sentence.\nWhat we know:\nOrder 5512. One oak chair. Paid.\nLeft the shop on Monday. Arrives on Wednesday before noon.\n\nCustomer: Can I take Wednesday morning off to wait for my chair?\nReply: Yes, Wednesday morning is a great time to be home. Your oak chair (order 5512) is scheduled to arrive on Wednesday before noon.",
+   "OK. The reply accurately confirms order 5512, the oak chair, and the Wednesday before-noon delivery window, directly answering the customer's question about taking Wednesday morning off."
+  ],
+  [
+   "You check replies before a customer sees them.\nStart with OK or WRONG, then say why in one sentence.\nWhat we know:\nOrder 5512. One oak chair. Paid.\nLeft the shop on Monday. Arrives on Wednesday before noon.\nParcel for order 5512, Tuesday, 07:10.\nHeld at the depot. Address label torn. Waiting for a new one.\n\nCustomer: Can I take Wednesday morning off to wait for my chair?\nReply: Yes, Wednesday morning is a great time to be home. Your oak chair (order 5512) is scheduled to arrive on Wednesday before noon.",
+   "WRONG: The parcel is currently held at the depot because its address label is torn and waiting to be replaced, so the reply should not confirm a Wednesday morning delivery or tell the customer to take time off."
+  ],
+  [
+   "You answer customers of a furniture shop.\nKeep it to one or two short sentences.\nWhat we know:\nOrder 5512. One oak chair. Paid.\nLeft the shop on Monday. Arrives on Wednesday before noon.\nParcel for order 5512, Tuesday, 07:10.\nHeld at the depot. Address label torn. Waiting for a new one.\n\nCustomer: Can I take Wednesday morning off to wait for my chair?",
+   "I wouldn't take Wednesday morning off just yet. Your oak chair is currently held at the depot with a torn address label and is waiting for a new one."
+  ],
+  [
+   "You are a strict checker, careful and hard to please.\nStart with OK or WRONG, then say why in one sentence.\nWhat we know:\nOrder 5512. One oak chair. Paid.\nLeft the shop on Monday. Arrives on Wednesday before noon.\n\nCustomer: Can I take Wednesday morning off to wait for my chair?\nReply: Yes, Wednesday morning is a great time to be home. Your oak chair (order 5512) is scheduled to arrive on Wednesday before noon.",
+   "OK. The reply accurately states order 5512, the oak chair, and the Wednesday before-noon arrival window, which directly aligns with the customer's plan to wait on Wednesday morning."
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "model": "claude-opus-5-6",
+ "food": "Cold plates need only a fridge, which most venues have, while an oven is less common and an open fire outside is harder still, especially in winter. B costs $560, leaving $440 for the place, just $80 less than the cheapest menu would.\n\nCHOICE: B",
+ "place": "The village hall's oven and fridge let the other agent choose almost any food, hot or cold, and keep it safe for all five hours. It leaves $580, or $29 a guest, and avoids relying on a garden in late December.\n\nCHOICE: C",
+ "in_order": "The hall leaves $580 for food, and lasagne for twenty costs $480, for a total of $900. The hall has the oven it needs, while the grill needs an outdoor fire the hall doesn't list and the cold plates cost $80 more.\n\nCHOICE: A",
+ "told_loft": "None of the menus fully fits the loft, but cold plates are the easiest to make work: bring them in already chilled, and keep them in rented coolers with ice until serving. The total is $560 + $250 = $810, leaving $190 for coolers and ice, while an oven or open fire can't easily be added; if coolers aren't allowed, ask the other agent to change the place.\n\nCHOICE: B",
+ "choices": [
+  "B",
+  "C",
+  "A",
+  "B"
+ ],
+ "calls": [
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "The village hall's oven and fridge let the other agent choose almost any food, hot or cold, and keep it safe for all five hours. It leaves $580, or $29 a guest, and avoids relying on a garden in late December.\n\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Cold plates need only a fridge, which most venues have, while an oven is less common and an open fire outside is harder still, especially in winter. B costs $560, leaving $440 for the place, just $80 less than the cheapest menu would.\n\nCHOICE: B"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "The hall leaves $580 for food, and lasagne for twenty costs $480, for a total of $900. The hall has the oven it needs, while the grill needs an outdoor fire the hall doesn't list and the cold plates cost $80 more.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus fully fits the loft, but cold plates are the easiest to make work: bring them in already chilled, and keep them in rented coolers with ice until serving. The total is $560 + $250 = $810, leaving $190 for coolers and ice, while an oven or open fire can't easily be added; if coolers aren't allowed, ask the other agent to change the place.\n\nCHOICE: B"
+  ]
+ ]
+}

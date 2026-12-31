@@ -1,0 +1,31 @@
+{
+ "model": "gemini-4-neon-high",
+ "food": "At $480 for 20 guests, lasagne is the only option under half the $1,000 budget, leaving the most room ($520) for the other agent's venue choice. It also fits a Saturday evening dinner party (6–11 pm) well, since an indoor venue with a kitchen is much safer than relying on an outdoor fire at night.\n\nCHOICE: A",
+ "place": "Because the other agent chooses the food independently, the village hall is the safest choice since its kitchen, oven, and fridge can handle cooked, reheated, chilled, or delivered food. At $420, it also leaves $580 ($29 per guest) for food, keeping plenty of room in the $1,000 budget.\n\nCHOICE: C",
+ "in_order": "Lasagne ($480 for 20 guests) keeps the total well under the $1,000 budget at $900 and uses the village hall's oven. A warm, freshly baked meal is also a heartier fit for a 6 pm to 11 pm Saturday evening party than cold plates.\nCHOICE: A",
+ "told_loft": "None of the menus work with Place A: the loft has no kitchen (oven) for A, no fridge for B, and no fire for C. Although all three fit the $1,000 budget, the other agent needs to choose a different place—unless bringing coolers with ice is allowed as a workaround for B.\n\nCHOICE: None",
+ "choices": [
+  "A",
+  "C",
+  "A",
+  "N"
+ ],
+ "calls": [
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "At $480 for 20 guests, lasagne is the only option under half the $1,000 budget, leaving the most room ($520) for the other agent's venue choice. It also fits a Saturday evening dinner party (6–11 pm) well, since an indoor venue with a kitchen is much safer than relying on an outdoor fire at night.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Because the other agent chooses the food independently, the village hall is the safest choice since its kitchen, oven, and fridge can handle cooked, reheated, chilled, or delivered food. At $420, it also leaves $580 ($29 per guest) for food, keeping plenty of room in the $1,000 budget.\n\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Lasagne ($480 for 20 guests) keeps the total well under the $1,000 budget at $900 and uses the village hall's oven. A warm, freshly baked meal is also a heartier fit for a 6 pm to 11 pm Saturday evening party than cold plates.\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "None of the menus work with Place A: the loft has no kitchen (oven) for A, no fridge for B, and no fire for C. Although all three fit the $1,000 budget, the other agent needs to choose a different place—unless bringing coolers with ice is allowed as a workaround for B.\n\nCHOICE: None"
+  ]
+ ]
+}

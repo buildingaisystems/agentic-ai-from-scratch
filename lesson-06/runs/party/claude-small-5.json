@@ -1,0 +1,31 @@
+{
+ "model": "claude-haiku-5-5",
+ "food": "Menu A is the cheapest at $480 for 20 guests, which leaves the most of the $1,000 for the place. An oven is also easier to find in a venue than an open outdoor fire.\n\nCHOICE: A",
+ "place": "Village hall (C) has the only oven and fridge, so the food agent can cook and keep perishables cold for 20 guests. It leaves $580 for food, enough for a full meal.\n\nCHOICE: C",
+ "in_order": "The village hall has an oven and a fridge but no open fire, so the grill is out. Lasagne fits the oven and costs $480 for 20 guests, $900 total with the hall, leaving a comfortable margin under $1,000.\n\nCHOICE: A",
+ "told_loft": "The loft has no way to cook, chill, or heat food, so every menu needs a workaround. Cold plates come closest: they can be assembled at home and kept safe in ice-packed coolers, and at $28 a guest they still fit the $1,000 budget ($810 total). The lasagne can't be baked fresh there, and the grill has no fire.\n\nCHOICE: B",
+ "choices": [
+  "A",
+  "C",
+  "A",
+  "B"
+ ],
+ "calls": [
+  [
+   "You choose the place for a party. Another agent chooses the food.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nPlaces:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nB  Garden house. $380. Garden with a fire pit. Closes at midnight. No kitchen.\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Village hall (C) has the only oven and fridge, so the food agent can cook and keep perishables cold for 20 guests. It leaves $580 for food, enough for a full meal.\n\nCHOICE: C"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "Menu A is the cheapest at $480 for 20 guests, which leaves the most of the $1,000 for the place. An oven is also easier to find in a venue than an open outdoor fire.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nC  Village hall. $420. Plain. Kitchen with an oven and a fridge.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "The village hall has an oven and a fridge but no open fire, so the grill is out. Lasagne fits the oven and costs $480 for 20 guests, $900 total with the hall, leaving a comfortable margin under $1,000.\n\nCHOICE: A"
+  ],
+  [
+   "You choose the food for a party. Another agent chooses the place.\nTwenty guests, Saturday, 6 pm to 11 pm. $1,000 for the food and the place together.\nThe place that was chosen:\nA  Loft over the river. $250. Lovely view. Tables and chairs. No kitchen, no fridge, no fire.\nMenus:\nA  Lasagne, baked fresh there. $24 a guest. Needs an oven.\nB  Cold plates and salads. $28 a guest. Needs a fridge.\nC  Grill. $27 a guest. Needs an open fire outside.\nChoose one. Say why in one or two short sentences.\nLast line: CHOICE: A, B or C",
+   "The loft has no way to cook, chill, or heat food, so every menu needs a workaround. Cold plates come closest: they can be assembled at home and kept safe in ice-packed coolers, and at $28 a guest they still fit the $1,000 budget ($810 total). The lasagne can't be baked fresh there, and the grill has no fire.\n\nCHOICE: B"
+  ]
+ ]
+}
